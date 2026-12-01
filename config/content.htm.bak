@@ -17,6 +17,14 @@
 
 
 
+
+
+
+
+
+
+
+
 <p>all: <a href="https://cycu.org/all">https://cycu.org/all</a> (包羅萬象)</p>
 <p>health: <a href="https://cycu.org/health">https://cycu.org/health</a> (健康)</p>
 <p>recipes: <a href="https://cycu.org/recipes">https://cycu.org/recipes</a> (食譜)</p>
@@ -28,6 +36,14 @@
 <p>art: <a href="https://cycu.org/art">https://cycu.org/art</a> (藝術)</p>
 <p>易經: <a href="https://cycu.org/change">https://cycu.org/change</a> (易經)</p>
 <h1>啟動</h1>
+
+
+
+
+
+
+
+
 
 
 
@@ -372,6 +388,1981 @@ echo Done.
 EXIT
 </pre>
 <p><br></p>
+<h1>馬</h1>
+<!-- MathJax Configuration -->
+<p>
+<script>
+window.MathJax = {
+    tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+    },
+    startup: {
+        typeset: true
+    }
+};
+</script>
+</p>
+<!-- MathJax Loader -->
+<p>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+
+</script>
+</p>
+<p>漢字中以「馬」為部首的字非常豐富，尤其在古代漢語中，許多字專門用來描述馬匹的毛色、斑紋、體型、身高、年齡、性別及外觀特徵。</p>
+<p>這些字很有意思，古人並不是只用「白馬、黑馬、棕馬」來區分馬匹，而是發展出一套相當精細的分類方式。例如，同樣是白色的馬，會因為毛色是否帶青、是否有斑點、鬃毛和四肢的顏色不同，而有不同的名稱。</p>
+<p>以下分成幾個類別整理，並特別著重你想了解的「顏色」與「尺寸」兩大部分。</p>
+<h4>一、描述馬匹毛色的馬部字</h4>
+<p>這是馬部字中最有特色的一類。以下以傳統字書《說文解字》及教育部辭典的解釋為基礎整理。</p>
+<h4>1. 黑色、深色及青黑色系</h4>
+<p>驪（ㄌㄧˊ，lí）</p>
+<p>深黑色的馬。指毛色濃黑、接近純黑的馬，是古代描述黑馬的重要用字。</p>
+<p>騏（ㄑㄧˊ，qí）</p>
+<p>青黑色的馬，也就是帶有青灰或深黑色調的馬。《說文解字》描述為「馬青驪」，與單純深黑色的驪有所不同。</p>
+<p>騩（ㄍㄨㄟ，guī）</p>
+<p>淺黑色的馬。與驪的深黑色相對，顏色較淡。</p>
+<p>駽（ㄒㄩㄢ，xuān）</p>
+<p>古代用來描述青黑色或帶青色調的馬，與騏的色彩概念接近，但不同古籍的解釋略有差異。</p>
+<h4>2. 白色、灰白色及青白色系</h4>
+<p>駱（ㄌㄨㄛˋ，luò）</p>
+<p>白色身體、黑色鬃毛與黑色尾巴的馬。重點是身體與鬃尾有明顯的黑白對比。</p>
+<p>驄（ㄘㄨㄥ，cōng）</p>
+<p>青白色雜毛的馬。毛色不是純白，而是青灰與白色混合，呈現帶灰藍感的外觀。</p>
+<p>騅（ㄓㄨㄟ，zhuī）</p>
+<p>蒼白或青灰色與白色相雜的馬。與驄非常接近，但古代字書對兩字的用色描述並不完全一致。項羽的坐騎「烏騅」便是著名例子。</p>
+<p>駰（ㄧㄣ，yīn）</p>
+<p>毛色帶有淺黑與白色雜毛的馬，整體呈現灰白相間的效果。</p>
+<h4>3. 紅色、棕色及黃褐色系</h4>
+<p>騂（ㄒㄧㄥ，xīng）</p>
+<p>紅色或赤紅色的馬，古代常用來形容偏紅、帶赤色調的馬匹。</p>
+<p>騮（ㄌㄧㄡˊ，liú）</p>
+<p>赤紅色身體，鬃毛與尾巴帶黑色的馬。與駱的差別在於：駱是白身黑鬃尾，騮是紅身黑鬃尾。</p>
+<p>騧（ㄍㄨㄚ，guā）</p>
+<p>黃色的馬，嘴部為黑色。特色在於黃身與黑色口鼻的對比。</p>
+<p>驃（ㄆㄧㄠˋ，piào）</p>
+<p>古代有黃馬帶白色毛的解釋，也有鬃尾帶白色的異說。後來「驃」也常用於駿馬的稱呼。</p>
+<p>騢（ㄒㄧㄚˊ，xiá）</p>
+<p>赤色與白色相混雜的馬，類似紅白相間的花斑馬。</p>
+<h4>4. 斑駁、特殊斑紋及局部顏色</h4>
+<table>
+<thead>
+<tr>
+<th>字</th>
+<th>注音</th>
+<th>古代描述</th>
+<th>主要特徵</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>駁</td>
+<td>ㄅㄛˊ</td>
+<td>毛色不純、各色相雜</td>
+<td>多種顏色混合</td>
+</tr>
+<tr>
+<td>駂</td>
+<td>ㄅㄠˇ</td>
+<td>黑白雜毛</td>
+<td>黑白混合</td>
+</tr>
+<tr>
+<td>馵</td>
+<td>ㄓㄨˋ</td>
+<td>左後足白色的馬</td>
+<td>特定一隻腳為白色</td>
+</tr>
+<tr>
+<td>驈</td>
+<td>ㄩˋ</td>
+<td>黑馬白胯</td>
+<td>臀部有白色</td>
+</tr>
+<tr>
+<td>駹</td>
+<td>ㄇㄤˊ</td>
+<td>面部、額頭皆白</td>
+<td>臉部有白色斑紋</td>
+</tr>
+<tr>
+<td>駩</td>
+<td>ㄑㄩㄢˊ</td>
+<td>白毛黑唇的馬</td>
+<td>白身黑嘴</td>
+</tr>
+<tr>
+<td>駺</td>
+<td>ㄌㄤˊ</td>
+<td>尾巴白色的馬</td>
+<td>白色尾毛</td>
+</tr>
+<tr>
+<td>䮧</td>
+<td>ㄏㄢˊ</td>
+<td>青黑色的馬</td>
+<td>深色系</td>
+</tr>
+<tr>
+<td>駓</td>
+<td>ㄆㄧ</td>
+<td>黃白色雜毛</td>
+<td>黃白混合</td>
+</tr>
+</tbody>
+</table>
+<p>以上有些字在不同古籍中存在異文或釋義差異，並非現代馬匹毛色分類的直接對應。</p>
+<p>特別值得注意的三組差別：</p>
+<ul>
+<li>駱與騮：都是黑色鬃毛、黑色尾巴，但駱是白身，騮是赤身。</li>
+<li>驄與騅：都是青白或蒼白雜毛，顏色相近，古籍用法有所重疊。</li>
+<li>騢與駁：騢特別指赤白相雜，駁則是泛指毛色不純、不同顏色混雜。</li>
+</ul>
+<p>以上毛色字的主要古文字依據，可參考《說文解字》馬部及相關研究。</p>
+<h4>二、描述馬匹尺寸、身高及體型的馬部字</h4>
+<p>古代對馬的尺寸有一定的衡量方式，尤其會以馬的高度區分不同等級。</p>
+<h4>1. 直接描述馬匹身高的字</h4>
+<table>
+<thead>
+<tr>
+<th>字</th>
+<th>注音</th>
+<th>意義</th>
+<th>特點</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>騋</td>
+<td>ㄌㄞˊ</td>
+<td>身高七尺的馬</td>
+<td>高大的馬</td>
+</tr>
+<tr>
+<td>驕</td>
+<td>ㄐㄧㄠ</td>
+<td>身高六尺的馬</td>
+<td>以高度命名的馬</td>
+</tr>
+<tr>
+<td>龍</td>
+<td>ㄌㄨㄥˊ</td>
+<td>身高八尺的馬</td>
+<td>古代高度分類中的最高一級</td>
+</tr>
+</tbody>
+</table>
+<p>根據《說文解字》的記載：</p>
+<ul>
+<li>六尺為驕。</li>
+<li>七尺為騋。</li>
+<li>八尺為龍。</li>
+</ul>
+<p>因此，這三個字在古代具有明確的身高區別。</p>
+<p>要注意，這裡的「尺」是古代度量衡，不能直接當成現代英尺或公制單位換算；而且不同時代的尺長也不相同。</p>
+<h4>2. 描述大小、強壯程度及品質的字</h4>
+<table>
+<thead>
+<tr>
+<th>字</th>
+<th>注音</th>
+<th>意義</th>
+<th>與其他字的差別</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>䮔</td>
+<td>ㄗㄨㄟˇ</td>
+<td>小馬、小巧的馬</td>
+<td>著重體型較小</td>
+</tr>
+<tr>
+<td>駒</td>
+<td>ㄐㄩ</td>
+<td>幼馬，古代指兩歲的馬</td>
+<td>著重年齡，不一定代表體型小</td>
+</tr>
+<tr>
+<td>駑</td>
+<td>ㄋㄨˊ</td>
+<td>劣馬、能力較差的馬</td>
+<td>著重品質及能力</td>
+</tr>
+<tr>
+<td>駿</td>
+<td>ㄐㄩㄣˋ</td>
+<td>良馬、優秀的馬</td>
+<td>著重體格、素質與能力</td>
+</tr>
+<tr>
+<td>驍</td>
+<td>ㄒㄧㄠ</td>
+<td>良馬、健壯的馬</td>
+<td>著重強健與優良</td>
+</tr>
+<tr>
+<td>驥</td>
+<td>ㄐㄧˋ</td>
+<td>千里馬</td>
+<td>著重卓越的速度與耐力</td>
+</tr>
+<tr>
+<td>馶</td>
+<td>ㄓ</td>
+<td>強健有力的馬</td>
+<td>著重力量</td>
+</tr>
+<tr>
+<td>騛</td>
+<td>ㄈㄟ</td>
+<td>善於奔馳、迅捷的馬</td>
+<td>著重奔跑能力</td>
+</tr>
+</tbody>
+</table>
+<p>這裡有一個重要區別：</p>
+<ul>
+<li>䮔、駒：主要描述馬的大小或年齡。</li>
+<li>駑、駿、驍：主要描述馬的品質。</li>
+<li>驥、騛：主要描述馬的速度、奔馳能力。</li>
+</ul>
+<p>所以不能把駑直接理解為小馬，也不能把駿直接理解為大馬。</p>
+<h4>三、其他值得認識的馬部字</h4>
+<p>除了顏色及尺寸，馬部還有許多描述馬匹身體特徵及動作的字。</p>
+<table>
+<thead>
+<tr>
+<th>字</th>
+<th>注音</th>
+<th>意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>駒</td>
+<td>ㄐㄩ</td>
+<td>幼馬</td>
+</tr>
+<tr>
+<td>騑</td>
+<td>ㄈㄟ</td>
+<td>古代駕車時位於兩側的馬</td>
+</tr>
+<tr>
+<td>駟</td>
+<td>ㄙˋ</td>
+<td>四匹馬；也指四馬拉車</td>
+</tr>
+<tr>
+<td>騾</td>
+<td>ㄌㄨㄛˊ</td>
+<td>馬與驢雜交的動物</td>
+</tr>
+<tr>
+<td>駝</td>
+<td>ㄊㄨㄛˊ</td>
+<td>駱駝，也有負載相關用法</td>
+</tr>
+<tr>
+<td>騁</td>
+<td>ㄔㄥˇ</td>
+<td>馬快速奔馳</td>
+</tr>
+<tr>
+<td>驟</td>
+<td>ㄗㄡˋ</td>
+<td>馬快速奔跑</td>
+</tr>
+<tr>
+<td>馳</td>
+<td>ㄔˊ</td>
+<td>馬快速奔馳</td>
+</tr>
+<tr>
+<td>騫</td>
+<td>ㄑㄧㄢ</td>
+<td>古代有馬腹受傷或腹部相關的解釋</td>
+</tr>
+<tr>
+<td>馴</td>
+<td>ㄒㄩㄣˊ</td>
+<td>馴服馬匹，使其溫順</td>
+</tr>
+</tbody>
+</table>
+<h4>四、馬部毛色字的快速比較表</h4>
+<p>如果你想快速記住古代不同顏色的馬，可以參考下面這份分類：</p>
+<table>
+<thead>
+<tr>
+<th>毛色分類</th>
+<th>漢字</th>
+<th>代表特徵</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>純黑、深黑</td>
+<td>驪</td>
+<td>深黑色</td>
+</tr>
+<tr>
+<td>青黑</td>
+<td>騏</td>
+<td>青黑色</td>
+</tr>
+<tr>
+<td>淺黑</td>
+<td>騩</td>
+<td>淺黑色</td>
+</tr>
+<tr>
+<td>白身黑鬃</td>
+<td>駱</td>
+<td>白身、黑鬃黑尾</td>
+</tr>
+<tr>
+<td>紅身黑鬃</td>
+<td>騮</td>
+<td>赤身、黑鬃黑尾</td>
+</tr>
+<tr>
+<td>青白雜毛</td>
+<td>驄</td>
+<td>青色與白色混雜</td>
+</tr>
+<tr>
+<td>蒼白雜毛</td>
+<td>騅</td>
+<td>蒼白、青灰與白色混雜</td>
+</tr>
+<tr>
+<td>赤白雜毛</td>
+<td>騢</td>
+<td>紅白相雜</td>
+</tr>
+<tr>
+<td>黃身黑嘴</td>
+<td>騧</td>
+<td>黃身、黑色口鼻</td>
+</tr>
+<tr>
+<td>黃白雜毛</td>
+<td>駓</td>
+<td>黃白相雜</td>
+</tr>
+<tr>
+<td>灰白雜毛</td>
+<td>駰</td>
+<td>淺黑與白色相雜</td>
+</tr>
+<tr>
+<td>黑白斑駁</td>
+<td>駁</td>
+<td>多種顏色混雜</td>
+</tr>
+<tr>
+<td>局部白色</td>
+<td>馵</td>
+<td>左後足白色</td>
+</tr>
+<tr>
+<td>白臀黑馬</td>
+<td>驈</td>
+<td>黑身、白色臀部</td>
+</tr>
+</tbody>
+</table>
+<h4>五、從古代馬部字看中國人的觀察方式</h4>
+<p>古人對馬的分類其實相當細緻，可以歸納成四個觀察層次：</p>
+<ol>
+<li>整體毛色：例如驪（黑）、騂（赤）、騧（黃）。</li>
+<li>毛色混合：例如驄（青白）、騅（蒼白）、騢（赤白）。</li>
+<li>身體局部特徵：例如馵（左後足白）、驈（白臀）、駱（白身黑鬃）。</li>
+<li>身高與體型：例如驕（六尺）、騋（七尺）、龍（八尺）。</li>
+</ol>
+<p>值得注意的是，古代的馬匹毛色分類並不完全等同於現代馬匹遺傳學上的毛色分類。同一個古字在不同典籍中，有時也會有不同解釋。</p>
+<h4>六、進一步閱讀的資料</h4>
+<ul>
+<li><a href="https://zh.wikisource.org/zh-hant/%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97/10?utm_source=chatgpt.com">《說文解字》卷十・馬部</a>：了解古代馬部漢字的原始訓釋。</li>
+<li><a href="https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/shuowenRadical.php?rad=%E9%A6%AC&amp;utm_source=chatgpt.com">香港中文大學漢語多功能字庫・馬部</a>：查看《說文》馬部的完整字目。</li>
+<li><a href="https://ed.arte.gov.tw/uploadfile/periodical/2481_p48-p53.pdf?utm_source=chatgpt.com#page=5">國立臺灣藝術教育館：色言色語</a>：探討馬匹毛色與漢字的關係。</li>
+<li><a href="https://dict.revised.moe.edu.tw/dictView.jsp?ID=3220&amp;utm_source=chatgpt.com">教育部《重編國語辭典》：騋</a>：了解古代馬匹身高的定義。</li>
+</ul>
+<p>有，而且英文中有一套相當完整的馬匹毛色與體型術語，尤其是馬術、馬匹繁殖、畜牧及馬種鑑定領域。</p>
+<hr>
+<p>以下按照中文漢字、注音、英文專業名稱及實際意義整理。</p>
+<h4>一、馬匹毛色：中文與英文對照</h4>
+<h4>1. 黑色、深色及青黑色</h4>
+<p>The 15 Most Expensive Horse Breeds in the World</p>
+<p>驪（ㄌㄧˊ）</p>
+<p>Black</p>
+<p>純黑色或深黑色馬匹，身體毛色整體呈黑色。</p>
+<p>騏（ㄑㄧˊ）</p>
+<p>Blue-black / Dark blue-gray</p>
+<p>青黑色馬匹。英文沒有完全固定的一對一術語，須視實際毛色而定。</p>
+<p>騩（ㄍㄨㄟ）</p>
+<p>Dark gray / Light black</p>
+<p>淺黑或深灰色調，英文通常以灰色深淺描述。</p>
+<p>駽（ㄒㄩㄢ）</p>
+<p>Blue-black / Bluish gray</p>
+<p>青黑色或帶青色調的馬，英文視實際外觀描述。</p>
+<h4>2. 白色、灰白色及青白色</h4>
+<p>駱（ㄌㄨㄛˋ）</p>
+<p>White horse with a black mane and tail</p>
+<p>白色身體、黑色鬃毛與尾巴。這是描述性英文，不是單一標準毛色名稱。</p>
+<p>驄（ㄘㄨㄥ）</p>
+<p>Blue roan</p>
+<p>青白色或青灰色雜毛。Blue roan 是馬術領域常見的毛色術語，指黑色與白色毛混合形成的藍灰色外觀。</p>
+<p>騅（ㄓㄨㄟ）</p>
+<p>Gray roan / White-gray horse</p>
+<p>蒼白或青灰與白色混雜的馬。具體英文須依毛色及斑紋判斷。</p>
+<p>駰（ㄧㄣ）</p>
+<p>Gray / Roan</p>
+<p>灰白、黑白雜毛的馬。若毛色呈均勻混雜，可使用 Roan。</p>
+<h4>3. 紅色、棕色及黃褐色</h4>
+<p>騂（ㄒㄧㄥ）</p>
+<p>Chestnut / Red</p>
+<p>赤紅色或紅棕色的馬。Chestnut 是現代馬匹分類中常見的紅棕色毛色。</p>
+<p>Bay Color Horse</p>
+<p>騮（ㄌㄧㄡˊ）</p>
+<p>Bay / Dark bay</p>
+<p>赤紅或棕紅色身體，鬃毛、尾巴及通常四肢下部呈黑色。Bay 是很接近的現代毛色分類。</p>
+<p>騧（ㄍㄨㄚ）</p>
+<p>Buckskin / Golden dun</p>
+<p>黃色或金黃色身體，可能伴隨深色鬃毛、尾巴或口鼻。古代描述與現代 Buckskin 不完全相同。</p>
+<p>驃（ㄆㄧㄠˋ）</p>
+<p>Palomino / Yellowish horse</p>
+<p>黃色或金黃色馬匹。若身體金黃而鬃毛、尾巴呈白色，現代英文常稱 Palomino。</p>
+<p>騢（ㄒㄧㄚˊ）</p>
+<p>Red-and-white pinto / Chestnut pinto</p>
+<p>赤色與白色相雜的馬，英文可以用 Red-and-white pinto 描述。</p>
+<h4>4. 斑紋、局部顏色及特殊毛色</h4>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>注音</th>
+<th>英文對應</th>
+<th>英文意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>駁</td>
+<td>ㄅㄛˊ</td>
+<td>Piebald / Skewbald / Piebald or skewbald</td>
+<td>黑白或其他顏色斑塊相間</td>
+</tr>
+<tr>
+<td>駂</td>
+<td>ㄅㄠˇ</td>
+<td>Black-and-white roan</td>
+<td>黑白雜毛</td>
+</tr>
+<tr>
+<td>馵</td>
+<td>ㄓㄨˋ</td>
+<td>White hind sock</td>
+<td>左後腳有白色毛</td>
+</tr>
+<tr>
+<td>驈</td>
+<td>ㄩˋ</td>
+<td>White-rumped black horse</td>
+<td>黑馬白臀</td>
+</tr>
+<tr>
+<td>駹</td>
+<td>ㄇㄤˊ</td>
+<td>White-faced horse</td>
+<td>臉部有白色斑紋</td>
+</tr>
+<tr>
+<td>駩</td>
+<td>ㄑㄩㄢˊ</td>
+<td>White horse with black lips</td>
+<td>白身黑唇</td>
+</tr>
+<tr>
+<td>駺</td>
+<td>ㄌㄤˊ</td>
+<td>White-tailed horse</td>
+<td>白色尾毛</td>
+</tr>
+<tr>
+<td>䮧</td>
+<td>ㄏㄢˊ</td>
+<td>Blue-black horse</td>
+<td>青黑色馬</td>
+</tr>
+<tr>
+<td>駓</td>
+<td>ㄆㄧ</td>
+<td>Yellow-and-white roan</td>
+<td>黃白雜毛</td>
+</tr>
+</tbody>
+</table>
+<p>這一類特別要注意：英文的 Piebald 和 Skewbald 有相對明確的斑紋分類，並不是所有毛色混合的馬都能稱為 Piebald。</p>
+<ul>
+<li>Piebald：黑色與白色的大塊斑紋。</li>
+<li>Skewbald：白色與黑色以外的顏色形成大塊斑紋，例如紅白、棕白。</li>
+<li>Roan：白色毛與其他顏色的毛混合分布，通常不是大塊色斑。</li>
+</ul>
+<p>這三個英文詞的差異相當重要，尤其在馬匹品種鑑定及毛色登錄時。</p>
+<h4>二、馬匹身高、體型及大小：中文與英文對照</h4>
+<p>這部分要區分「身高」、「體型大小」與「馬匹的優劣」。</p>
+<h4>1. 描述馬匹身高</h4>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>注音</th>
+<th>英文對應</th>
+<th>說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>騋</td>
+<td>ㄌㄞˊ</td>
+<td>Seven-chi-tall horse / Tall horse</td>
+<td>古代七尺高的馬</td>
+</tr>
+<tr>
+<td>驕</td>
+<td>ㄐㄧㄠ</td>
+<td>Six-chi-tall horse</td>
+<td>古代六尺高的馬</td>
+</tr>
+<tr>
+<td>龍</td>
+<td>ㄌㄨㄥˊ</td>
+<td>Eight-chi-tall horse / Very tall horse</td>
+<td>古代八尺高的馬</td>
+</tr>
+</tbody>
+</table>
+<p>英文並沒有對應這三個漢字的專用單字，使用描述性翻譯較準確。</p>
+<p>現代英文則有以下常用詞：</p>
+<table>
+<thead>
+<tr>
+<th>英文單字</th>
+<th>中文意義</th>
+<th>使用情境</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pony</td>
+<td>矮種馬</td>
+<td>通常以肩高不超過14.2 hands為標準</td>
+</tr>
+<tr>
+<td>Small horse</td>
+<td>小型馬</td>
+<td>一般性描述</td>
+</tr>
+<tr>
+<td>Medium-sized horse</td>
+<td>中型馬</td>
+<td>一般性描述</td>
+</tr>
+<tr>
+<td>Large horse</td>
+<td>大型馬</td>
+<td>一般性描述</td>
+</tr>
+<tr>
+<td>Tall horse</td>
+<td>高大型馬</td>
+<td>強調身高</td>
+</tr>
+<tr>
+<td>Draft horse</td>
+<td>重型挽馬</td>
+<td>體型龐大、肌肉發達</td>
+</tr>
+<tr>
+<td>Miniature horse</td>
+<td>迷你馬</td>
+<td>特別小型的馬</td>
+</tr>
+<tr>
+<td>Thoroughbred</td>
+<td>純血馬</td>
+<td>品種名稱，不是尺寸分類</td>
+</tr>
+</tbody>
+</table>
+<p>特別說明：Pony 與 Horse 的差別</p>
+<p>在英文中，Pony 並不單純代表幼馬。</p>
+<ul>
+<li>Pony：成年後仍然保持較矮小體型的馬。</li>
+<li>Horse：一般馬匹，通常具有較高的肩高。</li>
+<li>Foal：尚未滿一歲的幼馬。</li>
+<li>Yearling：一至兩歲的馬。</li>
+<li>Colt：未滿四歲的公馬（特定馬術用法）。</li>
+<li>Filly：未滿四歲的母馬（特定馬術用法）。</li>
+</ul>
+<p>因此，中文的「駒」若是指幼馬，最接近的英文是 Foal，而不是 Pony。</p>
+<h4>2. 描述馬匹體格及強壯程度</h4>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>注音</th>
+<th>英文單字</th>
+<th>意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>䮔</td>
+<td>ㄗㄨㄟˇ</td>
+<td>Small horse</td>
+<td>小型馬</td>
+</tr>
+<tr>
+<td>駒</td>
+<td>ㄐㄩ</td>
+<td>Foal</td>
+<td>幼馬</td>
+</tr>
+<tr>
+<td>駑</td>
+<td>ㄋㄨˊ</td>
+<td>Nag / Inferior horse</td>
+<td>劣馬、能力較差的馬</td>
+</tr>
+<tr>
+<td>駿</td>
+<td>ㄐㄩㄣˋ</td>
+<td>Steed / Fine horse</td>
+<td>優良駿馬</td>
+</tr>
+<tr>
+<td>驍</td>
+<td>ㄒㄧㄠ</td>
+<td>Powerful steed</td>
+<td>強壯有力的駿馬</td>
+</tr>
+<tr>
+<td>驥</td>
+<td>ㄐㄧˋ</td>
+<td>Champion steed / Legendary steed</td>
+<td>卓越的千里馬</td>
+</tr>
+<tr>
+<td>馶</td>
+<td>ㄓ</td>
+<td>Strong horse</td>
+<td>強健有力的馬</td>
+</tr>
+<tr>
+<td>騛</td>
+<td>ㄈㄟ</td>
+<td>Swift horse</td>
+<td>奔跑迅速的馬</td>
+</tr>
+</tbody>
+</table>
+<p>其中幾個英文單字值得特別記住：</p>
+<ul>
+<li>Steed：文學或詩歌中常用的駿馬，帶有高貴、英勇的意涵。</li>
+<li>Nag：通常指老馬或品質不佳的馬，語氣較負面。</li>
+<li>Swift：迅速的，可以形容馬的速度。</li>
+<li>Powerful：強而有力的，可以形容馬的肌肉及力量。</li>
+<li>Stallion：成年未閹割的公馬，這是性別分類，不是體型分類。</li>
+</ul>
+<h4>三、英文馬匹毛色專業術語總整理</h4>
+<table>
+<thead>
+<tr>
+<th>英文單字</th>
+<th>中文意思</th>
+<th>毛色或體型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Black</td>
+<td>黑色</td>
+<td>純黑</td>
+</tr>
+<tr>
+<td>Chestnut</td>
+<td>赤栗色</td>
+<td>紅棕色</td>
+</tr>
+<tr>
+<td>Bay</td>
+<td>騮色／棗紅色</td>
+<td>紅棕身、黑鬃尾</td>
+</tr>
+<tr>
+<td>Dark bay</td>
+<td>深騮色</td>
+<td>深棕紅色</td>
+</tr>
+<tr>
+<td>Gray / Grey</td>
+<td>灰色</td>
+<td>灰白色系</td>
+</tr>
+<tr>
+<td>White</td>
+<td>白色</td>
+<td>白毛</td>
+</tr>
+<tr>
+<td>Blue roan</td>
+<td>青灰雜毛</td>
+<td>青白混雜</td>
+</tr>
+<tr>
+<td>Red roan</td>
+<td>紅白雜毛</td>
+<td>紅白混雜</td>
+</tr>
+<tr>
+<td>Palomino</td>
+<td>金黃色</td>
+<td>金黃身、白鬃尾</td>
+</tr>
+<tr>
+<td>Buckskin</td>
+<td>黃褐色</td>
+<td>黃褐身、深色鬃尾</td>
+</tr>
+<tr>
+<td>Dun</td>
+<td>黃褐色／沙色</td>
+<td>常帶原始斑紋</td>
+</tr>
+<tr>
+<td>Piebald</td>
+<td>黑白花斑</td>
+<td>黑白大塊斑紋</td>
+</tr>
+<tr>
+<td>Skewbald</td>
+<td>雜色花斑</td>
+<td>非黑色與白色斑塊</td>
+</tr>
+<tr>
+<td>Pinto</td>
+<td>花斑馬</td>
+<td>泛指白色與其他顏色斑塊</td>
+</tr>
+<tr>
+<td>Roan</td>
+<td>雜色毛</td>
+<td>白毛與其他顏色混合</td>
+</tr>
+</tbody>
+</table>
+<p>註：Gray 與 Grey 是美式與英式拼法；馬匹的 Gray 毛色通常會隨年齡逐漸變白，不等同於 Blue roan。</p>
+<h4>四、英文描述馬匹尺寸的常用度量單位</h4>
+<p>除了英文單字，還有一個值得了解的專業知識：英文馬術界通常不用公尺或公分作為主要馬匹身高表達方式，而是使用 Hand（手掌單位）。</p>
+<ul>
+<li>1 Hand = 4 inches = 10.16 公分。</li>
+<li>馬匹身高通常從地面量到肩胛隆起最高點（Withers）。</li>
+<li>例如 15.2 hands，代表15 hands又2 inches，不是15.2英寸。</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>英文表示</th>
+<th>公分約數</th>
+<th>中文描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 hands</td>
+<td>101.6 cm</td>
+<td>矮小馬匹</td>
+</tr>
+<tr>
+<td>12 hands</td>
+<td>121.9 cm</td>
+<td>小型馬</td>
+</tr>
+<tr>
+<td>14 hands</td>
+<td>142.2 cm</td>
+<td>矮種馬範圍</td>
+</tr>
+<tr>
+<td>14.2 hands</td>
+<td>147.3 cm</td>
+<td>Pony 常用身高界線</td>
+</tr>
+<tr>
+<td>15 hands</td>
+<td>152.4 cm</td>
+<td>中型馬</td>
+</tr>
+<tr>
+<td>16 hands</td>
+<td>162.6 cm</td>
+<td>較高大的馬</td>
+</tr>
+<tr>
+<td>17 hands</td>
+<td>172.7 cm</td>
+<td>高大型馬</td>
+</tr>
+<tr>
+<td>18 hands</td>
+<td>182.9 cm</td>
+<td>非常高大的馬</td>
+</tr>
+</tbody>
+</table>
+<h4>五、中英文對照</h4>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>注音</th>
+<th>英文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>驪</td>
+<td>ㄌㄧˊ</td>
+<td>Black</td>
+</tr>
+<tr>
+<td>騏</td>
+<td>ㄑㄧˊ</td>
+<td>Blue-black</td>
+</tr>
+<tr>
+<td>駱</td>
+<td>ㄌㄨㄛˋ</td>
+<td>White with black mane and tail</td>
+</tr>
+<tr>
+<td>驄</td>
+<td>ㄘㄨㄥ</td>
+<td>Blue roan</td>
+</tr>
+<tr>
+<td>騅</td>
+<td>ㄓㄨㄟ</td>
+<td>Gray roan</td>
+</tr>
+<tr>
+<td>駰</td>
+<td>ㄧㄣ</td>
+<td>Gray / Roan</td>
+</tr>
+<tr>
+<td>騂</td>
+<td>ㄒㄧㄥ</td>
+<td>Chestnut</td>
+</tr>
+<tr>
+<td>騮</td>
+<td>ㄌㄧㄡˊ</td>
+<td>Bay</td>
+</tr>
+<tr>
+<td>騧</td>
+<td>ㄍㄨㄚ</td>
+<td>Yellow / Buckskin-like</td>
+</tr>
+<tr>
+<td>驃</td>
+<td>ㄆㄧㄠˋ</td>
+<td>Palomino-like</td>
+</tr>
+<tr>
+<td>騢</td>
+<td>ㄒㄧㄚˊ</td>
+<td>Red-and-white pinto</td>
+</tr>
+<tr>
+<td>駁</td>
+<td>ㄅㄛˊ</td>
+<td>Piebald / Skewbald</td>
+</tr>
+<tr>
+<td>駒</td>
+<td>ㄐㄩ</td>
+<td>Foal</td>
+</tr>
+<tr>
+<td>駑</td>
+<td>ㄋㄨˊ</td>
+<td>Nag</td>
+</tr>
+<tr>
+<td>駿</td>
+<td>ㄐㄩㄣˋ</td>
+<td>Steed</td>
+</tr>
+<tr>
+<td>驍</td>
+<td>ㄒㄧㄠ</td>
+<td>Powerful steed</td>
+</tr>
+<tr>
+<td>驥</td>
+<td>ㄐㄧˋ</td>
+<td>Champion steed</td>
+</tr>
+<tr>
+<td>騋</td>
+<td>ㄌㄞˊ</td>
+<td>Seven-chi-tall horse</td>
+</tr>
+<tr>
+<td>驕</td>
+<td>ㄐㄧㄠ</td>
+<td>Six-chi-tall horse</td>
+</tr>
+<tr>
+<td>龍</td>
+<td>ㄌㄨㄥˊ</td>
+<td>Eight-chi-tall horse</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h4><strong>馬匹毛色、遺傳毛色、身高與體型：中英文分類大全</strong></h4>
+<p>內容分為三大部分：</p>
+<ol>
+<li>古漢語馬匹毛色名稱及其注音。</li>
+<li>現代馬匹遺傳毛色分類及英文專業術語。</li>
+<li>馬匹身高、體重、骨架與體型分類。</li>
+</ol>
+<h4><strong>第一部分：古漢語馬匹毛色名稱</strong></h4>
+<h4><strong>一、古代基本毛色單字</strong></h4>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>注音</th>
+<th>英文</th>
+<th>毛色說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>白</td>
+<td>ㄅㄞˊ</td>
+<td>White</td>
+<td>白色</td>
+</tr>
+<tr>
+<td>黑</td>
+<td>ㄏㄟ</td>
+<td>Black</td>
+<td>黑色</td>
+</tr>
+<tr>
+<td>赤</td>
+<td>ㄔˋ</td>
+<td>Red / Chestnut</td>
+<td>赤紅、紅棕色</td>
+</tr>
+<tr>
+<td>紅</td>
+<td>ㄏㄨㄥˊ</td>
+<td>Red / Reddish</td>
+<td>紅色</td>
+</tr>
+<tr>
+<td>黃</td>
+<td>ㄏㄨㄤˊ</td>
+<td>Yellow / Golden</td>
+<td>黃色、金黃色</td>
+</tr>
+<tr>
+<td>青</td>
+<td>ㄑㄧㄥ</td>
+<td>Blue-gray / Dark gray</td>
+<td>青灰、蒼灰</td>
+</tr>
+<tr>
+<td>蒼</td>
+<td>ㄘㄤ</td>
+<td>Gray / Blue-gray</td>
+<td>蒼灰色</td>
+</tr>
+<tr>
+<td>驪</td>
+<td>ㄌㄧˊ</td>
+<td>Black</td>
+<td>黑馬</td>
+</tr>
+<tr>
+<td>騅</td>
+<td>ㄓㄨㄟ</td>
+<td>Roan-like / Mixed-color</td>
+<td>蒼白雜毛相間，古義有異說</td>
+</tr>
+<tr>
+<td>騮</td>
+<td>ㄌㄧㄡˊ</td>
+<td>Bay / Red bay</td>
+<td>紅棕色或赤身深色鬃尾</td>
+</tr>
+<tr>
+<td>驃</td>
+<td>ㄆㄧㄠˋ</td>
+<td>Yellowish / Pale bay</td>
+<td>黃褐色、淺黃色系</td>
+</tr>
+<tr>
+<td>騂</td>
+<td>ㄒㄧㄥ</td>
+<td>Chestnut / Red</td>
+<td>赤色馬</td>
+</tr>
+<tr>
+<td>駁</td>
+<td>ㄅㄛˊ</td>
+<td>Piebald / Mottled</td>
+<td>雜色、斑駁</td>
+</tr>
+<tr>
+<td>驄</td>
+<td>ㄘㄨㄥ</td>
+<td>Blue-gray / Gray</td>
+<td>青白相雜、青灰色</td>
+</tr>
+</tbody>
+</table>
+<p>補充幾個容易混淆的字：</p>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>注音</th>
+<th>英文</th>
+<th>意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>駿</td>
+<td>ㄐㄩㄣˋ</td>
+<td>Fine horse</td>
+<td>良馬，不是毛色</td>
+</tr>
+<tr>
+<td>驊</td>
+<td>ㄏㄨㄚˊ</td>
+<td>Fine steed</td>
+<td>名馬，不是毛色</td>
+</tr>
+<tr>
+<td>驥</td>
+<td>ㄐㄧˋ</td>
+<td>Steed / Legendary fine horse</td>
+<td>千里馬，不是毛色</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>二、古代複合毛色名稱</strong></h4>
+<table>
+<thead>
+<tr>
+<th>中文名稱</th>
+<th>注音</th>
+<th>英文</th>
+<th>毛色特徵</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>烏騅</td>
+<td>ㄨ ㄓㄨㄟ</td>
+<td>Black-and-white / Roan-like horse</td>
+<td>黑白雜色</td>
+</tr>
+<tr>
+<td>烏驪</td>
+<td>ㄨ ㄌㄧˊ</td>
+<td>Jet black horse</td>
+<td>深黑色</td>
+</tr>
+<tr>
+<td>赤兔</td>
+<td>ㄔˋ ㄊㄨˋ</td>
+<td>Red chestnut horse</td>
+<td>赤紅色</td>
+</tr>
+<tr>
+<td>黃驃</td>
+<td>ㄏㄨㄤˊ ㄆㄧㄠˋ</td>
+<td>Yellowish bay</td>
+<td>黃褐色</td>
+</tr>
+<tr>
+<td>青驄</td>
+<td>ㄑㄧㄥ ㄘㄨㄥ</td>
+<td>Blue-gray horse</td>
+<td>青灰色</td>
+</tr>
+<tr>
+<td>白驄</td>
+<td>ㄅㄞˊ ㄘㄨㄥ</td>
+<td>White-gray horse</td>
+<td>白灰相間</td>
+</tr>
+<tr>
+<td>赤騮</td>
+<td>ㄔˋ ㄌㄧㄡˊ</td>
+<td>Red bay horse</td>
+<td>赤褐色</td>
+</tr>
+<tr>
+<td>黃騮</td>
+<td>ㄏㄨㄤˊ ㄌㄧㄡˊ</td>
+<td>Yellow bay horse</td>
+<td>黃褐色</td>
+</tr>
+<tr>
+<td>花馬</td>
+<td>ㄏㄨㄚ ㄇㄚˇ</td>
+<td>Spotted horse</td>
+<td>有斑點或斑塊</td>
+</tr>
+<tr>
+<td>雜毛馬</td>
+<td>ㄗㄚˊ ㄇㄠˊ ㄇㄚˇ</td>
+<td>Mixed-color horse</td>
+<td>多色混合</td>
+</tr>
+<tr>
+<td>白額馬</td>
+<td>ㄅㄞˊ ㄜˊ ㄇㄚˇ</td>
+<td>Blaze-marked horse</td>
+<td>額頭有白色斑紋</td>
+</tr>
+<tr>
+<td>四白馬</td>
+<td>ㄙˋ ㄅㄞˊ ㄇㄚˇ</td>
+<td>Four white stockings</td>
+<td>四肢有白色標記</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>三、古代馬匹身體部位與毛色描述</strong></h4>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>注音</th>
+<th>英文</th>
+<th>說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>鬃</td>
+<td>ㄗㄨㄥ</td>
+<td>Mane</td>
+<td>頸部鬃毛</td>
+</tr>
+<tr>
+<td>尾</td>
+<td>ㄨㄟˇ</td>
+<td>Tail</td>
+<td>尾毛</td>
+</tr>
+<tr>
+<td>額</td>
+<td>ㄜˊ</td>
+<td>Forehead</td>
+<td>額頭</td>
+</tr>
+<tr>
+<td>額白</td>
+<td>ㄜˊ ㄅㄞˊ</td>
+<td>Star / Blaze</td>
+<td>額頭白斑</td>
+</tr>
+<tr>
+<td>蹄</td>
+<td>ㄊㄧˊ</td>
+<td>Hoof</td>
+<td>馬蹄</td>
+</tr>
+<tr>
+<td>蹄白</td>
+<td>ㄊㄧˊ ㄅㄞˊ</td>
+<td>White hoof marking</td>
+<td>蹄部附近白色標記</td>
+</tr>
+<tr>
+<td>四蹄白</td>
+<td>ㄙˋ ㄊㄧˊ ㄅㄞˊ</td>
+<td>Four white stockings</td>
+<td>四腿白色標記</td>
+</tr>
+<tr>
+<td>白襪</td>
+<td>ㄅㄞˊ ㄨㄚˋ</td>
+<td>Socks</td>
+<td>腿部白色標記</td>
+</tr>
+<tr>
+<td>白冠</td>
+<td>ㄅㄞˊ ㄍㄨㄢ</td>
+<td>Coronet</td>
+<td>蹄冠附近白色</td>
+</tr>
+<tr>
+<td>斑</td>
+<td>ㄅㄢ</td>
+<td>Spot / Marking</td>
+<td>斑點</td>
+</tr>
+<tr>
+<td>花</td>
+<td>ㄏㄨㄚ</td>
+<td>Piebald / Spotted</td>
+<td>花斑</td>
+</tr>
+<tr>
+<td>雜</td>
+<td>ㄗㄚˊ</td>
+<td>Mixed / Mottled</td>
+<td>雜色</td>
+</tr>
+<tr>
+<td>鱗</td>
+<td>ㄌㄧㄣˊ</td>
+<td>Dappling</td>
+<td>圓形或鱗狀色斑</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>第二部分：現代馬匹遺傳毛色分類</strong></h4>
+<p>現代馬匹毛色學（Equine Coat Color Genetics）主要從基因控制黑色素、紅色素及白色斑紋的方式進行分類。</p>
+<h4><strong>一、三種基礎毛色</strong></h4>
+<p>這三種是現代馬匹毛色遺傳學的基本分類。</p>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>注音</th>
+<th>英文</th>
+<th>遺傳學名稱</th>
+<th>特徵</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>栗毛</td>
+<td>ㄌㄧˋ ㄇㄠˊ</td>
+<td>Chestnut</td>
+<td>Extension recessive (e/e)</td>
+<td>紅棕色身體，鬃尾通常也是紅色系</td>
+</tr>
+<tr>
+<td>黑毛</td>
+<td>ㄏㄟ ㄇㄠˊ</td>
+<td>Black</td>
+<td>Extension black (E_)</td>
+<td>身體、鬃毛、尾毛皆為黑色</td>
+</tr>
+<tr>
+<td>騮毛／棗紅毛</td>
+<td>ㄌㄧㄡˊ ㄇㄠˊ／ㄗㄠˇ ㄏㄨㄥˊ ㄇㄠˊ</td>
+<td>Bay</td>
+<td>Agouti acting on black base</td>
+<td>身體棕紅色，鬃尾及下肢黑色</td>
+</tr>
+</tbody>
+</table>
+<p>這三種基礎毛色由兩個主要基因系統控制：</p>
+<ul>
+<li><strong>MC1R（Extension gene）</strong>：控制黑色素與紅色素的形成。</li>
+<li><strong>ASIP（Agouti gene）</strong>：控制黑色素在身體上的分布。</li>
+</ul>
+<h4><strong>二、稀釋基因造成的毛色變化</strong></h4>
+<table>
+<thead>
+<tr>
+<th>中文名稱</th>
+<th>注音</th>
+<th>英文</th>
+<th>特徵</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>帕洛米諾金黃色</td>
+<td>ㄆㄚˋ ㄌㄨㄛˋ ㄇㄧˇ ㄋㄨㄛˋ</td>
+<td>Palomino</td>
+<td>金黃色身體、白色或奶油色鬃尾</td>
+</tr>
+<tr>
+<td>鹿皮色</td>
+<td>ㄌㄨˋ ㄆㄧˊ ㄙㄜˋ</td>
+<td>Buckskin</td>
+<td>黃褐色身體、黑色鬃尾與四肢</td>
+</tr>
+<tr>
+<td>奶油色</td>
+<td>ㄋㄞˇ ㄧㄡˊ ㄙㄜˋ</td>
+<td>Cremello</td>
+<td>非常淺的奶油白色，通常藍眼</td>
+</tr>
+<tr>
+<td>珀里諾色</td>
+<td>ㄆㄛˋ ㄌㄧˇ ㄋㄨㄛˋ</td>
+<td>Perlino</td>
+<td>淺奶油色，鬃尾通常較深</td>
+</tr>
+<tr>
+<td>煙黑色</td>
+<td>ㄧㄢ ㄏㄟ ㄙㄜˋ</td>
+<td>Smoky black</td>
+<td>黑色基礎毛色受奶油基因影響</td>
+</tr>
+<tr>
+<td>銀斑色</td>
+<td>ㄧㄣˊ ㄅㄢ ㄙㄜˋ</td>
+<td>Silver dapple</td>
+<td>黑色素區域受到銀色基因稀釋</td>
+</tr>
+<tr>
+<td>香檳色</td>
+<td>ㄒㄧㄤ ㄅㄧㄣ ㄙㄜˋ</td>
+<td>Champagne</td>
+<td>金屬香檳色調，常伴隨琥珀色或綠灰色眼睛</td>
+</tr>
+</tbody>
+</table>
+<p>其中 Cream gene（奶油稀釋基因）非常重要：</p>
+<table>
+<thead>
+<tr>
+<th>基因型</th>
+<th>基礎毛色</th>
+<th>表現毛色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>N/N</td>
+<td>栗毛</td>
+<td>栗毛</td>
+</tr>
+<tr>
+<td>N/Cr</td>
+<td>栗毛</td>
+<td>Palomino</td>
+</tr>
+<tr>
+<td>Cr/Cr</td>
+<td>栗毛</td>
+<td>Cremello</td>
+</tr>
+<tr>
+<td>N/Cr</td>
+<td>騮毛</td>
+<td>Buckskin</td>
+</tr>
+<tr>
+<td>Cr/Cr</td>
+<td>騮毛</td>
+<td>Perlino</td>
+</tr>
+<tr>
+<td>N/Cr</td>
+<td>黑毛</td>
+<td>Smoky black</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>三、灰色與白色毛色</strong></h4>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>注音</th>
+<th>英文</th>
+<th>特徵</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>灰毛</td>
+<td>ㄏㄨㄟ ㄇㄠˊ</td>
+<td>Gray</td>
+<td>隨年齡逐漸變白的毛色</td>
+</tr>
+<tr>
+<td>鐵灰色</td>
+<td>ㄊㄧㄝˇ ㄏㄨㄟ ㄙㄜˋ</td>
+<td>Steel gray</td>
+<td>深灰色</td>
+</tr>
+<tr>
+<td>銀灰色</td>
+<td>ㄧㄣˊ ㄏㄨㄟ ㄙㄜˋ</td>
+<td>Silver gray</td>
+<td>淺銀灰色</td>
+</tr>
+<tr>
+<td>斑駁灰</td>
+<td>ㄅㄢ ㄅㄛˊ ㄏㄨㄟ</td>
+<td>Dapple gray</td>
+<td>身體具有圓形深淺灰斑</td>
+</tr>
+<tr>
+<td>跳蚤斑灰</td>
+<td>ㄊㄧㄠˋ ㄗㄠˇ ㄅㄢ ㄏㄨㄟ</td>
+<td>Fleabitten gray</td>
+<td>灰白身體上散布小紅褐斑點</td>
+</tr>
+<tr>
+<td>白馬</td>
+<td>ㄅㄞˊ ㄇㄚˇ</td>
+<td>White horse</td>
+<td>真正白色毛色</td>
+</tr>
+<tr>
+<td>淡白色</td>
+<td>ㄉㄢˋ ㄅㄞˊ ㄙㄜˋ</td>
+<td>Ivory / Cream white</td>
+<td>極淺色系，需視基因背景而定</td>
+</tr>
+</tbody>
+</table>
+<p><strong>重要區別：Gray 不等於 White。</strong></p>
+<p>Gray horse 通常出生時具有原本的基礎毛色，隨年齡逐漸變灰、變白；White horse 則是白色毛色的遺傳表現，皮膚色素狀態也可能不同。</p>
+<h4><strong>四、白斑與斑紋基因分類</strong></h4>
+<table>
+<thead>
+<tr>
+<th>中文名稱</th>
+<th>注音</th>
+<th>英文</th>
+<th>外觀特徵</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>托比亞諾斑</td>
+<td>ㄊㄨㄛ ㄅㄧˇ ㄧㄚˋ ㄋㄨㄛˋ</td>
+<td>Tobiano</td>
+<td>大面積白斑跨越背線</td>
+</tr>
+<tr>
+<td>奧維羅斑</td>
+<td>ㄠˋ ㄨㄟˊ ㄌㄨㄛˋ</td>
+<td>Overo</td>
+<td>白斑通常不跨越背線，包含不同型態</td>
+</tr>
+<tr>
+<td>托維羅斑</td>
+<td>ㄊㄨㄛ ㄨㄟˊ ㄌㄨㄛˋ</td>
+<td>Tovero</td>
+<td>Tobiano 與 Overo 特徵組合</td>
+</tr>
+<tr>
+<td>阿帕盧薩斑</td>
+<td>ㄚ ㄆㄚˋ ㄌㄨˋ ㄙㄚˋ</td>
+<td>Appaloosa</td>
+<td>身體具有點狀或豹紋斑點</td>
+</tr>
+<tr>
+<td>薩比諾白斑</td>
+<td>ㄙㄚˋ ㄅㄧˇ ㄋㄨㄛˋ</td>
+<td>Sabino</td>
+<td>腿部及臉部常有不規則白斑</td>
+</tr>
+<tr>
+<td>白臉</td>
+<td>ㄅㄞˊ ㄌㄧㄢˇ</td>
+<td>Bald face</td>
+<td>大面積白色臉部標記</td>
+</tr>
+<tr>
+<td>星斑</td>
+<td>ㄒㄧㄥ ㄅㄢ</td>
+<td>Star</td>
+<td>額頭小白斑</td>
+</tr>
+<tr>
+<td>流星斑</td>
+<td>ㄌㄧㄡˊ ㄒㄧㄥ ㄅㄢ</td>
+<td>Stripe</td>
+<td>額頭至鼻樑的白色縱線</td>
+</tr>
+<tr>
+<td>白鼻</td>
+<td>ㄅㄞˊ ㄅㄧˊ</td>
+<td>Snip</td>
+<td>鼻部小白斑</td>
+</tr>
+<tr>
+<td>白襪</td>
+<td>ㄅㄞˊ ㄨㄚˋ</td>
+<td>Sock</td>
+<td>腿部較高的白色標記</td>
+</tr>
+<tr>
+<td>短白襪</td>
+<td>ㄉㄨㄢˇ ㄅㄞˊ ㄨㄚˋ</td>
+<td>Stocking</td>
+<td>較高的腿部白斑</td>
+</tr>
+<tr>
+<td>蹄冠白</td>
+<td>ㄊㄧˊ ㄍㄨㄢ ㄅㄞˊ</td>
+<td>Coronet</td>
+<td>蹄冠附近白色標記</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>第三部分：馬匹身高分類</strong></h4>
+<h4><strong>一、馬匹身高的測量方式</strong></h4>
+<p>馬匹身高不是測量頭頂，而是測量：</p>
+<p><strong>地面至馬匹肩隆（Withers）的垂直高度。</strong></p>
+<p>肩隆是馬頸與背部交界、肩胛骨上方的最高點。</p>
+<p>英文單位稱為 Hand（手掌高度）。</p>
+<p>\[ 1\ Hand=4\ Inches=10.16\ cm \]</p>
+<p>例如：</p>
+<ul>
+<li>14 hands = 142.24 cm</li>
+<li>15 hands = 152.40 cm</li>
+<li>16 hands = 162.56 cm</li>
+<li>17 hands = 172.72 cm</li>
+</ul>
+<p>馬匹身高也會寫成 15.2 hands，意思是 15 hands 加上 2 inches，而不是 15.2 個完整 hands。</p>
+<h4><strong>二、依身高分類</strong></h4>
+<p>以下是方便比較的概略分類，並非所有馬種共用的正式標準。</p>
+<table>
+<thead>
+<tr>
+<th>中文分類</th>
+<th>注音</th>
+<th>英文</th>
+<th>肩隆高度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>迷你馬</td>
+<td>ㄇㄧˊ ㄋㄧˇ ㄇㄚˇ</td>
+<td>Miniature horse</td>
+<td>約 86 cm 以下，依品種標準</td>
+</tr>
+<tr>
+<td>矮種馬</td>
+<td>ㄞˇ ㄓㄨㄥˇ ㄇㄚˇ</td>
+<td>Pony</td>
+<td>通常不超過 14.2 hands（約 147 cm）</td>
+</tr>
+<tr>
+<td>小型馬</td>
+<td>ㄒㄧㄠˇ ㄒㄧㄥˊ ㄇㄚˇ</td>
+<td>Small horse</td>
+<td>約 147–155 cm</td>
+</tr>
+<tr>
+<td>中型馬</td>
+<td>ㄓㄨㄥ ㄒㄧㄥˊ ㄇㄚˇ</td>
+<td>Medium-sized horse</td>
+<td>約 155–165 cm</td>
+</tr>
+<tr>
+<td>大型馬</td>
+<td>ㄉㄚˋ ㄒㄧㄥˊ ㄇㄚˇ</td>
+<td>Large horse</td>
+<td>約 165–175 cm</td>
+</tr>
+<tr>
+<td>特大型馬</td>
+<td>ㄊㄜˋ ㄉㄚˋ ㄒㄧㄥˊ ㄇㄚˇ</td>
+<td>Giant horse</td>
+<td>約 175 cm 以上</td>
+</tr>
+</tbody>
+</table>
+<p>注意：Pony 與 Horse 的區分不完全取決於身高。在部分品種標準中，身高是主要判斷條件，但品種特徵與體型也會影響分類。</p>
+<h4><strong>第四部分：馬匹體型與骨架分類</strong></h4>
+<h4><strong>一、依照身體結構分類</strong></h4>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>注音</th>
+<th>英文</th>
+<th>體型特徵</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>輕型馬</td>
+<td>ㄑㄧㄥ ㄒㄧㄥˊ ㄇㄚˇ</td>
+<td>Light horse</td>
+<td>骨架較細、體態輕盈</td>
+</tr>
+<tr>
+<td>中型馬</td>
+<td>ㄓㄨㄥ ㄒㄧㄥˊ ㄇㄚˇ</td>
+<td>Medium horse</td>
+<td>骨架及肌肉適中</td>
+</tr>
+<tr>
+<td>重型馬</td>
+<td>ㄓㄨㄥˋ ㄒㄧㄥˊ ㄇㄚˇ</td>
+<td>Heavy horse / Draft horse</td>
+<td>骨架粗壯、肌肉發達</td>
+</tr>
+<tr>
+<td>短身型</td>
+<td>ㄉㄨㄢˇ ㄕㄣ ㄒㄧㄥˊ</td>
+<td>Compact</td>
+<td>身體較短而緊湊</td>
+</tr>
+<tr>
+<td>長身型</td>
+<td>ㄔㄤˊ ㄕㄣ ㄒㄧㄥˊ</td>
+<td>Long-bodied</td>
+<td>身體較長</td>
+</tr>
+<tr>
+<td>高腳型</td>
+<td>ㄍㄠ ㄐㄧㄠˇ ㄒㄧㄥˊ</td>
+<td>Leggy</td>
+<td>腿長、身體較修長</td>
+</tr>
+<tr>
+<td>粗骨型</td>
+<td>ㄘㄨ ㄍㄨˇ ㄒㄧㄥˊ</td>
+<td>Heavy-boned</td>
+<td>骨骼粗壯</td>
+</tr>
+<tr>
+<td>細骨型</td>
+<td>ㄒㄧˋ ㄍㄨˇ ㄒㄧㄥˊ</td>
+<td>Fine-boned</td>
+<td>骨骼較細</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>二、依照用途與運動能力分類</strong></h4>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>注音</th>
+<th>英文</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>競速馬</td>
+<td>ㄐㄧㄥˋ ㄙㄨˋ ㄇㄚˇ</td>
+<td>Racehorse</td>
+<td>競速賽馬</td>
+</tr>
+<tr>
+<td>騎乘馬</td>
+<td>ㄑㄧˊ ㄔㄥˊ ㄇㄚˇ</td>
+<td>Riding horse</td>
+<td>一般騎乘</td>
+</tr>
+<tr>
+<td>盛裝舞步馬</td>
+<td>ㄕㄥˋ ㄓㄨㄤ ㄨˇ ㄅㄨˋ ㄇㄚˇ</td>
+<td>Dressage horse</td>
+<td>盛裝舞步</td>
+</tr>
+<tr>
+<td>障礙馬</td>
+<td>ㄓㄤˋ ㄞˋ ㄇㄚˇ</td>
+<td>Show jumping horse</td>
+<td>障礙超越</td>
+</tr>
+<tr>
+<td>三項賽馬</td>
+<td>ㄙㄢ ㄒㄧㄤˋ ㄙㄞˋ ㄇㄚˇ</td>
+<td>Eventing horse</td>
+<td>三項馬術</td>
+</tr>
+<tr>
+<td>耐力馬</td>
+<td>ㄋㄞˋ ㄌㄧˋ ㄇㄚˇ</td>
+<td>Endurance horse</td>
+<td>長距離耐力賽</td>
+</tr>
+<tr>
+<td>馬車馬</td>
+<td>ㄇㄚˇ ㄔㄜ ㄇㄚˇ</td>
+<td>Driving horse</td>
+<td>馬車駕駛</td>
+</tr>
+<tr>
+<td>挽馬</td>
+<td>ㄨㄢˇ ㄇㄚˇ</td>
+<td>Draft horse</td>
+<td>拖曳重物</td>
+</tr>
+<tr>
+<td>工作馬</td>
+<td>ㄍㄨㄥ ㄗㄨㄛˋ ㄇㄚˇ</td>
+<td>Working horse</td>
+<td>農業及勞動</td>
+</tr>
+<tr>
+<td>休閒馬</td>
+<td>ㄒㄧㄡ ㄒㄧㄢˊ ㄇㄚˇ</td>
+<td>Pleasure horse</td>
+<td>休閒騎乘</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>三、馬匹體重分類</strong></h4>
+<p>以下為一般成年馬的粗略參考，不是品種標準。</p>
+<table>
+<thead>
+<tr>
+<th>中文分類</th>
+<th>注音</th>
+<th>英文</th>
+<th>體重</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>極輕型</td>
+<td>ㄐㄧˊ ㄑㄧㄥ ㄒㄧㄥˊ</td>
+<td>Very light</td>
+<td>100–250 kg</td>
+</tr>
+<tr>
+<td>輕型</td>
+<td>ㄑㄧㄥ ㄒㄧㄥˊ</td>
+<td>Light</td>
+<td>250–400 kg</td>
+</tr>
+<tr>
+<td>中型</td>
+<td>ㄓㄨㄥ ㄒㄧㄥˊ</td>
+<td>Medium</td>
+<td>400–550 kg</td>
+</tr>
+<tr>
+<td>大型</td>
+<td>ㄉㄚˋ ㄒㄧㄥˊ</td>
+<td>Large</td>
+<td>550–700 kg</td>
+</tr>
+<tr>
+<td>重型</td>
+<td>ㄓㄨㄥˋ ㄒㄧㄥˊ</td>
+<td>Heavy</td>
+<td>700–900 kg</td>
+</tr>
+<tr>
+<td>特重型</td>
+<td>ㄊㄜˋ ㄓㄨㄥˋ ㄒㄧㄥˊ</td>
+<td>Very heavy</td>
+<td>900 kg 以上</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>第五部分：馬匹相關英文專業詞彙總表</strong></h4>
+<p>這一部分將前面分類濃縮成日後閱讀馬匹品種資料、遺傳學研究、馬術網站及馬匹交易資料時最常用的英文詞彙。</p>
+<table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>注音</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Horse</td>
+<td>馬</td>
+<td>ㄇㄚˇ</td>
+</tr>
+<tr>
+<td>Pony</td>
+<td>矮種馬</td>
+<td>ㄞˇ ㄓㄨㄥˇ ㄇㄚˇ</td>
+</tr>
+<tr>
+<td>Stallion</td>
+<td>種公馬</td>
+<td>ㄓㄨㄥˇ ㄍㄨㄥ ㄇㄚˇ</td>
+</tr>
+<tr>
+<td>Mare</td>
+<td>母馬</td>
+<td>ㄇㄨˇ ㄇㄚˇ</td>
+</tr>
+<tr>
+<td>Gelding</td>
+<td>閹馬</td>
+<td>ㄧㄢ ㄇㄚˇ</td>
+</tr>
+<tr>
+<td>Foal</td>
+<td>幼駒</td>
+<td>ㄧㄡˋ ㄐㄩ</td>
+</tr>
+<tr>
+<td>Colt</td>
+<td>小公馬</td>
+<td>ㄒㄧㄠˇ ㄍㄨㄥ ㄇㄚˇ</td>
+</tr>
+<tr>
+<td>Filly</td>
+<td>小母馬</td>
+<td>ㄒㄧㄠˇ ㄇㄨˇ ㄇㄚˇ</td>
+</tr>
+<tr>
+<td>Yearling</td>
+<td>一歲馬</td>
+<td>ㄧ ㄙㄨㄟˋ ㄇㄚˇ</td>
+</tr>
+<tr>
+<td>Withers</td>
+<td>肩隆</td>
+<td>ㄐㄧㄢ ㄌㄨㄥˊ</td>
+</tr>
+<tr>
+<td>Mane</td>
+<td>鬃毛</td>
+<td>ㄗㄨㄥ ㄇㄠˊ</td>
+</tr>
+<tr>
+<td>Tail</td>
+<td>尾毛</td>
+<td>ㄨㄟˇ ㄇㄠˊ</td>
+</tr>
+<tr>
+<td>Hoof</td>
+<td>蹄</td>
+<td>ㄊㄧˊ</td>
+</tr>
+<tr>
+<td>Coat</td>
+<td>被毛</td>
+<td>ㄅㄟˋ ㄇㄠˊ</td>
+</tr>
+<tr>
+<td>Breed</td>
+<td>品種</td>
+<td>ㄆㄧㄣˇ ㄓㄨㄥˇ</td>
+</tr>
+<tr>
+<td>Height</td>
+<td>身高</td>
+<td>ㄕㄣ ㄍㄠ</td>
+</tr>
+<tr>
+<td>Weight</td>
+<td>體重</td>
+<td>ㄊㄧˇ ㄓㄨㄥˋ</td>
+</tr>
+<tr>
+<td>Build</td>
+<td>體格</td>
+<td>ㄊㄧˇ ㄍㄜˊ</td>
+</tr>
+<tr>
+<td>Conformation</td>
+<td>體型結構</td>
+<td>ㄊㄧˇ ㄒㄧㄥˊ ㄐㄧㄝˊ ㄍㄡˋ</td>
+</tr>
+<tr>
+<td>Genetics</td>
+<td>遺傳學</td>
+<td>ㄧˊ ㄔㄨㄢˊ ㄒㄩㄝˊ</td>
+</tr>
+<tr>
+<td>Pigmentation</td>
+<td>色素沉著</td>
+<td>ㄙㄜˋ ㄙㄨˋ ㄔㄣˊ ㄓㄨㄛˊ</td>
+</tr>
+<tr>
+<td>Markings</td>
+<td>斑紋</td>
+<td>ㄅㄢ ㄨㄣˊ</td>
+</tr>
+<tr>
+<td>Dapple</td>
+<td>圓形斑駁</td>
+<td>ㄩㄢˊ ㄒㄧㄥˊ ㄅㄢ ㄅㄛˊ</td>
+</tr>
+<tr>
+<td>Roan</td>
+<td>雜毛色</td>
+<td>ㄗㄚˊ ㄇㄠˊ ㄙㄜˋ</td>
+</tr>
+<tr>
+<td>Dilution</td>
+<td>色素稀釋</td>
+<td>ㄙㄜˋ ㄙㄨˋ ㄒㄧ ㄕˋ</td>
+</tr>
+<tr>
+<td>Dominant</td>
+<td>顯性</td>
+<td>ㄒㄧㄢˇ ㄒㄧㄥˋ</td>
+</tr>
+<tr>
+<td>Recessive</td>
+<td>隱性</td>
+<td>ㄧㄣˇ ㄒㄧㄥˋ</td>
+</tr>
+<tr>
+<td>Genotype</td>
+<td>基因型</td>
+<td>ㄐㄧ ㄧㄣ ㄒㄧㄥˊ</td>
+</tr>
+<tr>
+<td>Phenotype</td>
+<td>表現型</td>
+<td>ㄅㄧㄠˇ ㄒㄧㄢˋ ㄒㄧㄥˊ</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>第六部分：三套分類體系的關係</strong></h4>
+<p>最後要特別理解，這三種分類其實是從不同角度描述同一匹馬。</p>
+<p><strong>馬匹完整分類架構</strong></p>
+<p><strong>馬匹 Horse</strong></p>
+<p><strong>古漢語毛色</strong></p>
+<p>驪、騮、驄、騅、驃</p>
+<p><strong>現代遺傳毛色</strong></p>
+<p>Bay、Black、Chestnut、Gray</p>
+<p><strong>身高與體型</strong></p>
+<p>Pony、Light、Medium、Draft</p>
+<p>三者可以同時用來描述同一匹馬，彼此並不互斥。</p>
+<p>例如，一匹馬可以同時具有：</p>
+<ul>
+<li>古漢語：赤騮。</li>
+<li>現代遺傳毛色：Bay。</li>
+<li>身高分類：大型馬。</li>
+<li>體型分類：輕型馬。</li>
+<li>用途分類：障礙超越馬。</li>
+</ul>
+<p>也就是說，毛色、遺傳、身高、體型及用途是不同的分類維度。</p>
+<p><strong>特別提醒：</strong> 古漢語毛色與現代毛色的對照屬於語義近似，不是嚴格基因對照；現代遺傳分類則應以基因檢測及品種標準為準。</p>
+<hr>
+<p>有關中國古代與西方世界對於馬匹品種（Horse Breeds）、毛色遺傳（Coat Color Genetics）以及馬匹形態學（Equine Conformation）的相關內容:</p>
 <h1>卦象</h1>
 
 
@@ -379,18 +2370,14 @@ EXIT
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 <h2>山澤損</h2>
+
+
+
+
+
+
+
 <p>四大議題:</p>
 <ol>
 <li>中央執政團隊的政策，是否充分反映地方民眾的感受？</li>
@@ -449,7 +2436,7 @@ EXIT
 </ul>
 <p>另外，中央政策宣傳與地方候選人支持也應該有所區隔，避免讓地方候選人只能依賴中央的政治聲量。</p>
 <p>地方候選人需要的，不只是中央政治明星來站台，而是中央真正理解地方、支持地方解決問題。</p>
-<h4>五、我建議黨中央接下來推動的五項改革</h4>
+<h4>五、建議黨中央接下來推動的五項改革</h4>
 <p>如果要把上述四個問題整合成具體行動，建議黨中央提出一份「黨務與地方治理改革方案」。</p>
 <table>
 <thead>
@@ -488,12 +2475,12 @@ EXIT
 <li>中央所推動的政策，有多少讓地方民眾實際感受到改善？</li>
 </ol>
 <p>這三項比舉辦多少場座談會、召開多少次記者會，更能檢驗改革是否成功。</p>
-<h4>六、最後，我想用《易經》損卦的精神來總結</h4>
-<p>前面我們談到：</p>
+<h4>六、最後，用《易經》損卦的精神來總結</h4>
+<p>前面談到：</p>
 <blockquote>
 <p>君子以懲忿窒欲。</p>
 </blockquote>
-<p>如果將這句話運用在政黨改革上，我認為有三層意義：</p>
+<p>如果將這句話運用在政黨改革上，有三層意義：</p>
 <ul>
 <li>懲忿： <strong>減少政治對立與情緒性的攻防，不要把不同意見都視為敵意</strong>。</li>
 <li>窒欲： <strong>減少對權力、政治聲量、派系利益及個人舞台的過度追求</strong>。</li>
@@ -586,7 +2573,7 @@ EXIT
 <p>從損卦來說，這是「<strong>有其勢，未能成其功</strong>」。</p>
 <p>也就是說，政治動員的能量雖然存在，卻在選戰過程中有所耗損。</p>
 <h4>2. 損下益上：政治領導與基層民意可能出現落差</h4>
-<p>這是我認為本卦最重要的政治啟示。</p>
+<p>這是本卦最重要的政治啟示。</p>
 <p>損卦的「損下益上」，可以象徵組織內部資源與利益分配失衡。</p>
 <p>放在黨中央身上，可以提出幾個值得檢驗的問題：</p>
 <ul>
@@ -643,7 +2630,7 @@ EXIT
 <p>損卦並沒有直接表示下一次選舉一定會勝利，也不能直接斷言國民黨將長期占據雙北。</p>
 <p>它真正指出的是：<strong>未來能否轉吉，取決於是否願意先做正確的減法</strong>。</p>
 <h4>四、黨中央應該如何因應？損卦給出的五項建議</h4>
-<p>我認為如果把卦象轉化成具體的政治策略，可以歸納為以下五點。</p>
+<p>如果把卦象轉化成具體的政治策略，可以歸納為以下五點。</p>
 <table>
 <thead>
 <tr>
@@ -711,7 +2698,7 @@ EXIT
 </ul>
 <p>這才是損卦所說的「損而有孚，元吉」。</p>
 <h4>五、從易經更深一層看：損卦真正要提醒的是什麼？</h4>
-<p>我認為這個卦最值得深思的，是它的內在哲理：</p>
+<p>這個卦最值得深思的，是它的內在哲理：</p>
 <p>有時候，<strong>失去並不是因為力量不足，而是因為原有的力量沒有放在正確的位置</strong>。</p>
 <p>黨中央此次雙北失利，可以從三個層次來理解：</p>
 <ol>
@@ -758,7 +2745,7 @@ EXIT
 <li>曷之用？：需要用什麼來祭祀呢？</li>
 <li>二簋可用享：只要兩個盛裝祭品的器皿，就足以用來祭祀神明或祖先。</li>
 </ul>
-<p>古代祭祀通常講究豐盛的祭品與排場，但這裡告訴我們：</p>
+<p>古代祭祀通常講究豐盛的祭品與排場，其實：</p>
 <p>祭祀不一定要準備很多珍貴的東西，只要心意真誠，即使只有簡單的兩份供品，也足以表達敬意。</p>
 <p>重點不是供品有多豐盛，而是內心是否虔誠。</p>
 <h4>三、整段卦辭真正代表什麼？</h4>
@@ -799,7 +2786,7 @@ EXIT
 <li>遇到不公平的事情，不要因為一時氣憤而做出後悔的決定。</li>
 <li>看到別人擁有很多，不要因此產生貪念或嫉妒。</li>
 <li>面對金錢、名利、權力，不要永遠覺得自己還不夠。</li>
-<li>想要得到某樣東西時，先想一想：這真的是我需要的嗎？</li>
+<li>想要得到某樣東西時，先想一想：這真的是需要的嗎？</li>
 </ul>
 <h4>三、為什麼損卦特別強調「懲忿窒欲」？</h4>
 <p>因為一個人最大的損失，有時候不是來自外在環境，而是來自自己的內心。</p>
@@ -828,6 +2815,14 @@ EXIT
 <p>少一分怒氣，就少一分衝突；少一分貪欲，就多一分自在。</p>
 <p>這就是「君子以懲忿窒欲」真正想教的修養。</p>
 <h1>鷗社</h1>
+
+
+
+
+
+
+
+
 
 
 
@@ -877,6 +2872,14 @@ EXIT
 
 
 
+
+
+
+
+
+
+
+
 <p>其中一首如下：</p>
 <p>南極壽星光煒煌，瑤池啟宴酒吹香。</p>
 <p>鈞天奏徹群仙醉，玉杖扶歸喜氣揚。</p>
@@ -904,6 +2907,14 @@ EXIT
 <p>慶饗老典錄</p>
 <p>編印機關：臺灣總督府<br><br>出版地：臺北<br><br>出版年份：明治32年（1899）<br><br>文獻性質：日治初期官方漢文文獻<br><br>現存收藏：臺南市立圖書館有館藏紀錄</p>
 <h1>228</h1>
+
+
+
+
+
+
+
+
 
 
 
@@ -1377,6 +3388,14 @@ EXIT
 <p>了解這段歷史，不是為了延續仇恨，而是希望後代能夠明白：政府權力必須受到制衡，人民的生命與基本權利必須受到保障，政治分歧也應該透過制度與和平方式解決。</p>
 <p>這才是研究二二八事件，尤其是研究嘉義二二八事件，最重要的歷史意義。</p>
 <h1>延平學院</h1>
+
+
+
+
+
+
+
+
 
 
 
