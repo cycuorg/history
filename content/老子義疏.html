@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>老子義疏</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>History</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="About.html">About</a><ul class="dropdown">
+<li><a href="啟動.html">啟動</a></li>
+<li class="has-children"><a href="道德經.html">道德經</a><ul class="dropdown">
+<li><a href="創新者建言.html">創新者建言</a></li>
+</ul>
+</li>
+<li><a href="馬.html">馬</a></li>
+</ul>
+</li>
+<li><a href="老子義疏.html">老子義疏</a></li>
+<li class="has-children"><a href="卦象.html">卦象</a><ul class="dropdown">
+<li><a href="山澤損.html">山澤損</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="鷗社.html">鷗社</a><ul class="dropdown">
+<li><a href="慶饗老典錄.html">慶饗老典錄</a></li>
+</ul>
+</li>
+<li><a href="蔣介石.html">蔣介石</a></li>
+<li class="has-children"><a href="228.html">228</a><ul class="dropdown">
+<li><a href="前因後果.html">前因後果</a></li>
+</ul>
+</li>
+<li><a href="延平學院.html">延平學院</a></li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<h1>老子義疏</h1>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="馬.html">Previous: 馬</a></div>
+<div class="next"><a href="卦象.html">Next: 卦象</a> &gt;&gt;</div>
+</nav>
+
+
+
+
+<p>《老子義疏註》（通稱《老子義疏註全集》）是近代學者吳靜宇於 1965 年（民國 54 年）撰著並出版的《道德經》詮釋專著，在台灣民間與一貫道等宗教修持領域流傳極廣。</p>
+<p>該書針對《老子》八十一章進行逐章逐句的拆解，融合了傳統注疏體例與近代通俗宣講的特色，以下為其內容摘要與核心特點：</p>
+<p>一、 內容摘要</p>
+<p>全書依循通行本《道德經》架構，分為〈道經〉（第 1 至 37 章）與〈德經〉（第 38 至 81 章）兩大部分，每章皆按照固定結構展開解析：</p>
+<p>• 經文標注：完整收錄《老子》原文，並附有國語注音與斷句，降低古文閱讀門檻。</p>
+<p>• 字詞訓詁（註）：針對關鍵字詞、古音通假與難解虛字進行基礎字義解釋。</p>
+<p>• 白話語譯與文意串講（疏）：將艱澀的先秦韻文翻譯為流暢的白話文，逐句疏通上下文的邏輯脈絡。</p>
+<p>• 義理闡發（義）：將各章哲理延伸至身心修養、處世智慧與宗教性命工夫，教導讀者如何將「<strong>無為、守柔、清靜</strong>」落實於日常生活中。</p>
+<p>二、 核心特點</p>
+<ol>
+<li>「三教合一」的詮釋視角 書中不侷限於純粹的先秦道家哲學，而是大量援引儒家倫理（如修身齊家、仁義道德的內化）與佛家心性觀念（如空性、去執）來互證《老子》，體現近代民間宗教與傳統書院「三教同源、理無二致」的會通精神。</li>
+<li>「由哲入修」的實踐導向 相較於學院派偏重文字考據或純粹形上學思辨，本書更強調內聖外王與性命雙修。作者常將抽象的「道體」轉化為具體的修心法門（如收心、去慾、涵養元氣），帶有濃厚的勸善與修道指導色彩。</li>
+<li>體例完備且極具親和力 結合了古代「注（解字）」、「疏（解句）」、「義（解理）」的嚴謹架構，同時搭配現代白話注解與國語注音，兼顧了傳統經典的莊重感與大眾自學、讀誦的便利性。 (註：在古典文獻史上，南朝齊顧歡曾著有《老子義疏》，但原書多已散佚；現今坊間與圖書館常見書名為《老子義疏註》的完整專著，皆指吳靜宇此一版本。)</li>
+</ol>
+<hr>
+<h4>《老子義疏》內容摘要與思想特色詳解</h4>
+<p>這部著作是中國道教思想史上相當重要的《道德經》注疏，不只是解釋老子的文字，更重要的是透過老子的思想，建立唐代道教的「重玄學」哲學體系。</p>
+<p>它的核心問題是：</p>
+<p>如何超越有與無、是與非、執著與不執著，進而體悟真正的道？</p>
+<h4>一、作者與成書背景</h4>
+<p>作者：成玄英</p>
+<ul>
+<li>朝代：唐初。</li>
+<li>身分：道士、道教思想家。</li>
+<li>重要著作：《老子義疏》、《莊子疏》、《道德經開題序訣義疏》等。</li>
+<li>思想定位：唐代道教重玄學的代表人物。</li>
+</ul>
+<p>成玄英生活於佛教、道教與儒家思想交流相當活躍的時代。</p>
+<p>當時佛教中觀思想已經對中國哲學產生深刻影響，尤其是對「空」、「有」、「無」及認識方式的探討。</p>
+<p>成玄英吸收了中國魏晉玄學、莊子哲學及佛教中觀思想，重新詮釋《道德經》，形成具有道教特色的重玄思想。</p>
+<h4>《老子義疏》的版本與流傳</h4>
+<p>這部書的原始傳本並未完整保存，現存材料主要來自敦煌文獻及其他道教注疏所引用的成玄英文字。</p>
+<p>近代學者蒙文通蒐集、校勘相關資料，輯成《老子成玄英疏》六卷，於1946年由四川省立圖書館石印刊行。</p>
+<p>另外，嚴靈峰也曾輯校相關材料，編成五卷本。</p>
+<h4>二、全書內容摘要</h4>
+<p>《老子義疏》的基本工作，是逐章解釋《道德經》八十一章的經文，並且從各章的思想關係中，建立一套完整的道教哲學體系。</p>
+<p>全書依照《道德經》的傳統結構，分為《道經》與《德經》兩大部分。</p>
+<h4>全書思想架構</h4>
+<p>上篇：《道經》（第一章至第三十七章）</p>
+<h4>道的本體與宇宙根源</h4>
+<ul>
+<li>道的本質與特性</li>
+<li>有與無的關係</li>
+<li>萬物生成與變化</li>
+<li>無為、自然及體道的方法</li>
+</ul>
+<p>下篇：《德經》（第三十八章至第八十一章）</p>
+<h4>道的實踐與人生境界</h4>
+<ul>
+<li>德的本質與修養</li>
+<li>處世與待人之道</li>
+<li>聖人的無為政治</li>
+<li>柔弱、不爭與返樸歸真</li>
+</ul>
+<p>最終思想歸宿</p>
+<h4>重玄之道</h4>
+<p>超越有無兩端，進一步超越對「玄」本身的執著，達到無所滯礙的精神境界。</p>
+<h4>（一）第一部分：《道經》——探討道的本體與宇宙根源</h4>
+<p>《道經》主要討論宇宙萬物的根源、道的本質，以及人如何認識和體悟道。</p>
+<ol>
+<li>道的本質：超越語言與概念</li>
+</ol>
+<p>對於《道德經》第一章：</p>
+<p>「道可道，非常道；名可名，非常名。」</p>
+<p>成玄英認為，道不是一般語言、名稱或概念所能完全表達的。</p>
+<p>人們所認識的道，往往只是透過語言建立的有限認識，而真正的道超越這些固定界限。</p>
+<p>因此，修道者不能將語言所描述的道，直接當成道的全部。</p>
+<p>這也意味著：認識道必須超越表面概念，避免執著於文字與名相。</p>
+<ol start="2">
+<li>有與無：宇宙生成的根本關係</li>
+</ol>
+<p>《道德經》第四十章：</p>
+<p>「天下萬物生於有，有生於無。」</p>
+<p>成玄英並不將有與無視為絕對對立、互不相容的兩種存在。</p>
+<p>他認為道超越有無的固定分別，而有與無都不能被當成道的全部。</p>
+<p>其思想重點是：</p>
+<ul>
+<li>有：呈現出來的具體事物與現象。</li>
+<li>無：不能以具體形態限定的道之幽深境界。</li>
+<li>道：超越有無二分的根本之理。</li>
+</ul>
+<p>因此，不能只執著於有，也不能只執著於無。</p>
+<ol start="3">
+<li>道生萬物：道與萬物的關係</li>
+</ol>
+<p>成玄英強調，道並非與萬物完全隔離的外在創造者。</p>
+<p>道與萬物之間具有密切關係。</p>
+<p>他提出的思想包括：</p>
+<ul>
+<li>道不離物，物不離道。</li>
+<li>道外無物，物外無道。</li>
+<li>道與物不能簡單地說完全相同，也不能說完全不同。</li>
+</ul>
+<p>這種觀點突破了將道視為遠離現實世界之抽象本體的理解。</p>
+<p>道既是萬物生成變化的根源，也體現在萬物的存在與運行之中。</p>
+<ol start="4">
+<li>無為自然：體道的實踐方法</li>
+</ol>
+<p>成玄英繼承老子無為自然的思想，認為人應當減少主觀造作與過度執著。</p>
+<p>無為並非什麼事情都不做，而是不以私欲強行干預事物的自然運行。</p>
+<p>例如：</p>
+<ul>
+<li>不以個人欲望強迫他人。</li>
+<li>不以主觀成見限制事物發展。</li>
+<li>不刻意追求名利與外在表現。</li>
+<li>順應事物本身的條件與規律。</li>
+</ul>
+<p>這種無為思想不僅是人生修養的方法，也是政治治理的重要原則。</p>
+<h4>（二）第二部分：《德經》——探討道的實踐與人生修養</h4>
+<p>如果說《道經》主要探討「道是什麼」，那麼《德經》則更重視「如何依道而行」。</p>
+<ol>
+<li>德的本質：道在生命中的具體呈現</li>
+</ol>
+<p>《道德經》第三十八章：</p>
+<p>「上德不德，是以有德；下德不失德，是以無德。」</p>
+<p>成玄英重視德與道之間的關係。</p>
+<p>真正具有高尚德行的人，不會刻意表現自己有德，也不會將道德當成自我炫耀的資本。</p>
+<p>這種德行不是外在形式的追求，而是內在體道之後自然流露的表現。</p>
+<ol start="2">
+<li>柔弱勝剛強</li>
+</ol>
+<p>老子認為柔弱具有超越剛強的力量。</p>
+<p>成玄英將這種思想放在修道與人生實踐的脈絡中理解。</p>
+<p>例如：</p>
+<ul>
+<li>水不與萬物爭，而能滋養萬物。</li>
+<li>柔弱不代表軟弱，而是不以強力傷害事物。</li>
+<li>不爭不是消極，而是不陷入無謂的競逐。</li>
+<li>謙下可以避免自滿與自我封閉。</li>
+</ul>
+<p>這些觀念反映出道家以柔克剛、以退為進的人生智慧。</p>
+<ol start="3">
+<li>聖人無為：政治治理的理想</li>
+</ol>
+<p>成玄英對老子政治思想的解釋，重視聖人不以私欲干預百姓生活。</p>
+<p>理想的治理方式應當：</p>
+<ul>
+<li>減少不必要的政令與干涉。</li>
+<li>不以統治者的私欲作為政策依據。</li>
+<li>使人民能夠安居樂業。</li>
+<li>尊重社會與人民自然發展的規律。</li>
+</ul>
+<p>其核心不是否定一切政治制度，而是反對過度控制與人為造作。</p>
+<ol start="4">
+<li>少私寡欲：回歸自然的生命境界</li>
+</ol>
+<p>成玄英重視修道者對欲望及執著的反省。</p>
+<p>人之所以產生許多煩惱，往往是因為對外在名利、得失、是非與自我觀念過度執著。</p>
+<p>因此，修道者應逐步減少私欲，放下對外在事物的控制，回歸自然與純樸的生命狀態。</p>
+<p>這不只是行為上的節制，更是內在心境的轉化。</p>
+<h4>三、全書最重要的核心思想：「重玄之道」</h4>
+<p>這是《老子義疏》最值得深入研究的部分，也是成玄英與其他《道德經》注家的重要區別。</p>
+<h4>1. 什麼是重玄？</h4>
+<p>「重玄」是對《道德經》第一章：</p>
+<p>「玄之又玄，眾妙之門。」</p>
+<p>所作的哲學性發揮。</p>
+<p>一般人理解玄，可能認為玄就是深奧、神秘、難以理解。</p>
+<p>但是成玄英認為，真正的玄不只是深奧的道理，更是一種不執著於任何固定觀念的精神境界。</p>
+<p>其思想可以分成四個層次：</p>
+<h4>重玄思想的四個層次</h4>
+<ol>
+<li>第一層：破有 不執著於具體事物、外在形象、名利及物質存在。</li>
+<li>第二層：破無 不因為否定有，就轉而執著於空無、虛無或什麼都沒有。</li>
+<li>第三層：破玄 即使已經超越有無，也不能認為自己掌握了某種絕對的玄妙境界。</li>
+<li>第四層：再破其執 連自己已經不執著的觀念，也不能成為新的執著，最終達到無所滯礙。</li>
+</ol>
+<h4>思想歸宿：不滯於有，不滯於無，也不滯於玄。</h4>
+<p>這裡有一個非常重要的觀念：</p>
+<p>真正的超越，不只是放下某種執著，更要放下自己已經超越執著的自我認定。</p>
+<p>例如：</p>
+<ul>
+<li>有人執著於物質財富。</li>
+<li>有人認為自己不追求財富，所以比別人高尚。</li>
+<li>有人進一步認為自己已經超越物質與精神的對立。</li>
+</ul>
+<p>但是成玄英的重玄思想會提醒我們：即使「我已經超越」這個念頭，也可能成為新的執著。</p>
+<p>因此，真正的修道必須不斷消解固定觀念。</p>
+<h4>2. 重玄思想與佛教中觀的關係</h4>
+<p>成玄英的重玄思想與佛教中觀哲學有明顯的思想交流。</p>
+<p>兩者都重視破除對有、無及固定概念的執著。</p>
+<table>
+<thead>
+<tr>
+<th>比較項目</th>
+<th>成玄英重玄思想</th>
+<th>佛教中觀思想</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>思想重點</td>
+<td>超越有無兩種執著</td>
+<td>破除對諸法實有的執著</td>
+</tr>
+<tr>
+<td>方法</td>
+<td>雙遣、再遣</td>
+<td>空性、中道、破執</td>
+</tr>
+<tr>
+<td>重要問題</td>
+<td>如何體悟重玄之道</td>
+<td>如何理解諸法空性</td>
+</tr>
+<tr>
+<td>思想歸宿</td>
+<td>不滯於有無及玄</td>
+<td>不執著於空有二邊</td>
+</tr>
+</tbody>
+</table>
+<p>不過，兩者不能完全等同。</p>
+<p>成玄英仍以道教的道、自然、無為及體道修養作為思想核心，並不是單純將佛教中觀搬入道教。</p>
+<p>他是運用佛教哲學的思辨方式，深化老子的玄學思想，建立道教自己的哲學論述。</p>
+<h4>四、《老子義疏》的六大特色</h4>
+<p>從中國哲學、道教思想史及古典注疏學的角度來看，這部著作有六個值得注意的特色。</p>
+<h4>特色一：以重玄思想重新詮釋老子</h4>
+<p>這是全書最重要的特色。</p>
+<p>一般《道德經》注解，可能著重解釋自然、無為、道與德的關係。</p>
+<p>但成玄英更進一步，將這些思想納入重玄哲學體系。</p>
+<p>例如：</p>
+<ul>
+<li>老子說「無為」，成玄英進一步討論如何不執著於有為與無為。</li>
+<li>老子說「有無相生」，成玄英進一步討論如何超越有無的二元對立。</li>
+<li>老子說「玄之又玄」，成玄英進一步討論如何連玄妙本身也不執著。</li>
+</ul>
+<p>因此，這部書不只是注釋《道德經》，更具有哲學體系建構的意義。</p>
+<h4>特色二：融會儒、道、佛三家思想</h4>
+<p>成玄英所處的時代，三教思想交流頻繁。</p>
+<p>他的思想具有以下特徵：</p>
+<table>
+<thead>
+<tr>
+<th>思想來源</th>
+<th>吸收的主要觀念</th>
+<th>在《老子義疏》中的表現</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>老子</td>
+<td>道、無為、自然、柔弱</td>
+<td>以道作為思想根本</td>
+</tr>
+<tr>
+<td>莊子</td>
+<td>齊物、逍遙、超越是非</td>
+<td>超越主觀成見與二元分別</td>
+</tr>
+<tr>
+<td>佛教中觀</td>
+<td>空、有、雙遣、破執</td>
+<td>建構重玄的思辨方法</td>
+</tr>
+<tr>
+<td>魏晉玄學</td>
+<td>本體、玄理、有無問題</td>
+<td>深化道的本體論討論</td>
+</tr>
+</tbody>
+</table>
+<p>這種融合並不是將三家思想簡單拼湊，而是透過道教自身的思想架構，重新吸收與轉化其他哲學觀念。</p>
+<h4>特色三：注重章節之間的思想連貫性</h4>
+<p>這部書的一項重要注疏特色，是不只逐句解釋經文，也重視每一章與前後章的關係。</p>
+<p>其注釋通常具有以下結構：</p>
+<ol>
+<li>交代本章與前章的思想關係。</li>
+<li>說明本章的主要宗旨。</li>
+<li>將本章經文分成不同段落。</li>
+<li>逐段解釋經文的哲學意義。</li>
+<li>歸納各段文字所表達的思想。</li>
+</ol>
+<p>例如，第一章不只是解釋「道可道，非常道」，還涉及整部《道經》的思想宗旨。</p>
+<p>第三十八章則承接《道經》，進一步展開《德經》的思想。</p>
+<p>這使全書具有系統性的哲學結構，而不是零散的字詞解釋。</p>
+<h4>特色四：運用辯證思維解決哲學問題</h4>
+<p>成玄英經常採用正反相對、層層否定的思考方式。</p>
+<p>例如：</p>
+<ul>
+<li>有與無。</li>
+<li>動與靜。</li>
+<li>是與非。</li>
+<li>有為與無為。</li>
+<li>執著與不執著。</li>
+</ul>
+<p>他的思考並不止於指出兩者的差異，而是進一步追問：為什麼人會執著其中一端？如何才能超越這種執著？</p>
+<p>這種思考方式使《老子義疏》具有高度的哲學思辨性。</p>
+<h4>特色五：重視修心與精神境界</h4>
+<p>成玄英並不把道理解為單純的抽象哲學概念。</p>
+<p>他也關注修道者如何在日常生活中體現道。</p>
+<p>其修養方向包括：</p>
+<ul>
+<li>減少私欲。</li>
+<li>消除偏見。</li>
+<li>放下名利。</li>
+<li>不執著於是非。</li>
+<li>不以自我為中心。</li>
+<li>不執著於有無兩端。</li>
+<li>保持自然、虛靜的精神狀態。</li>
+</ul>
+<p>因此，《老子義疏》同時具有哲學思辨與道教修養論的特色。</p>
+<h4>特色六：具有高度的注疏學與思想史價值</h4>
+<p>成玄英的注疏方式，反映唐代學者解讀經典的方法。</p>
+<p>他不只說明文字表面意義，也透過章旨、科段及義理分析，建立經典內部的思想秩序。</p>
+<p>其注疏方法也反映了唐代道教如何吸收佛教思辨方法，發展出自身的理論體系。</p>
+<h4>五、《老子義疏》與其他《道德經》注本的比較</h4>
+<p>要真正理解成玄英的特色，可以與另外兩種重要注本比較。</p>
+<p>至聖先賢半身像 冊 王弼 - 故宮</p>
+<ol>
+<li>王弼《老子注》</li>
+</ol>
+<p>以魏晉玄學為背景，重視有無、本末及自然之理。</p>
+<p>特色：以哲學思辨解釋老子，尤其重視「以無為本」的思想。</p>
+<ol start="2">
+<li>河上公《老子道德經章句》</li>
+</ol>
+<p>重視養生、治國、修身及道教實踐。</p>
+<p>特色：將老子思想與養生、身心修煉及治國之道相結合。</p>
+<p>Security Verification</p>
+<ol start="3">
+<li>成玄英《老子義疏》</li>
+</ol>
+<p>以唐代道教重玄學為核心。</p>
+<p>特色：透過雙遣、再遣的思辨方式，超越有無及各種觀念上的執著。</p>
+<p>三者的主要差異可以歸納如下：</p>
+<table>
+<thead>
+<tr>
+<th>比較面向</th>
+<th>王弼</th>
+<th>河上公</th>
+<th>成玄英</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>思想主軸</td>
+<td>魏晉玄學</td>
+<td>道教修養</td>
+<td>道教重玄學</td>
+</tr>
+<tr>
+<td>重視問題</td>
+<td>有無、本末</td>
+<td>養生、治國</td>
+<td>超越有無</td>
+</tr>
+<tr>
+<td>解釋方式</td>
+<td>玄理分析</td>
+<td>修身實踐</td>
+<td>層層破執</td>
+</tr>
+<tr>
+<td>思想特色</td>
+<td>以無為本</td>
+<td>身國相通</td>
+<td>玄之又玄</td>
+</tr>
+</tbody>
+</table>
+<p>這裡尤其值得注意的是，王弼與成玄英雖然都重視有無問題，但成玄英並不只是延續王弼的「以無為本」，而是進一步提醒人們不能執著於無，甚至不能執著於任何一種被認定為最高的本體觀念。</p>
+<h4>六、《老子義疏》的歷史價值與影響</h4>
+<h4>1. 推動唐代道教哲學的發展</h4>
+<p>成玄英的重玄思想，使道教哲學不再只停留於對道、自然、無為的基本解釋，而是進一步深入探討：</p>
+<ul>
+<li>宇宙本體如何理解？</li>
+<li>有與無的關係為何？</li>
+<li>人如何超越主觀認識？</li>
+<li>如何達到不執著的精神境界？</li>
+</ul>
+<p>這使唐代道教哲學具有更成熟的理論思辨形式。</p>
+<h4>2. 促進道教與佛教哲學交流</h4>
+<p>成玄英對佛教中觀思想的吸收，反映出中國思想史上三教交流的重要現象。</p>
+<p>尤其是對空、有、雙遣等問題的探討，使道教哲學能夠與佛教進行更深入的理論對話。</p>
+<h4>3. 豐富《道德經》的詮釋傳統</h4>
+<p>成玄英將《道德經》從一般的政治哲學、人生哲學及宇宙論，進一步發展為具有深刻認識論與精神修養意義的哲學著作。</p>
+<p>這對後世研究道教哲學、玄學及中國注疏學，都具有重要參考價值。</p>
+<p>相關研究可參考鄭燦山〈唐初道士成玄英「重玄」的思維模式－以《老子義疏》為討論核心〉。</p>
+<h4>七、總結：如何掌握《老子義疏》的思想精髓？</h4>
+<p>如果要用一個完整的思想脈絡來理解這部書，我認為可以歸納成以下五個層次：</p>
+<h4>《老子義疏》的思想發展脈絡</h4>
+<ol>
+<li>認識道 理解道是萬物的根源，卻不能用固定語言與概念完全限定。</li>
+<li>理解有無 認識有與無的關係，不偏執於任何一端。</li>
+<li>破除執著 放下對物質、名利、觀念及自我的執著。</li>
+<li>超越玄理 即使理解了玄妙之道，也不將玄妙本身變成新的執著。</li>
+<li>回歸自然 在精神上達到虛靜、無為、自然與無所滯礙的境界。</li>
+</ol>
+<h4>最值得記住的三句話</h4>
+<ol>
+<li>不執著於有：不要把具體存在當成世界的全部。</li>
+<li>不執著於無：不要把空無當成唯一的真理。</li>
+<li>不執著於玄：不要把自己所理解的最高境界，再變成新的思想束縛。</li>
+</ol>
+<p>《老子義疏》最深刻的地方，在於它提出一種不斷反省自身認知的哲學方法。</p>
+<p>人不但要放下外在事物的執著，也要放下自己對道理、真理乃至修行境界的執著。</p>
+<p>這正是成玄英「重玄之道」的精神所在。</p>
+<h4>八、延伸閱讀與研究資料</h4>
+<p>若要進一步閱讀原典或進行學術研究，以下資料值得參考：</p>
+<ol>
+<li>《老子成玄英疏》六卷：蒙文通輯校本，可用來研究成玄英對《道德經》的具體解釋。</li>
+<li>《老子道德經開題序訣義疏》：成玄英相關著作，重點在於《老子》其人、其書及經典思想的闡釋。</li>
+<li>《莊子疏》：可與《老子義疏》對讀，了解成玄英如何運用重玄思想解釋老莊哲學。</li>
+<li>鄭燦山〈唐初道士成玄英「重玄」的思維模式－以《老子義疏》為討論核心〉：深入研究重玄思想的學術論文。</li>
+</ol>
+<p>原典及資料查閱：</p>
+<ul>
+<li><a href="https://crta.info/wiki/%E8%80%81%E5%AD%90%E7%BE%A9%E7%96%8F_-_E263?utm_source=chatgpt.com">中國宗教文本權威資料庫：《老子義疏》</a></li>
+<li><a href="https://zh.daoinfo.org/index.php?title=%E8%80%81%E5%AD%90%E6%88%90%E7%8E%84%E8%8B%B1%E7%96%8F&amp;variant=zh-hant&amp;utm_source=chatgpt.com">道教文化中心：《老子成玄英疏》</a></li>
+<li><a href="https://zh.daoinfo.org/index.php?title=%E8%80%81%E5%AD%90%E9%81%93%E5%BE%B7%E7%B6%93%E9%96%8B%E9%A1%8C%E5%BA%8F%E8%A8%A3%E7%BE%A9%E7%96%8F&amp;variant=zh-hant&amp;utm_source=chatgpt.com">道教文化中心：《老子道德經開題序訣義疏》</a></li>
+<li><a href="https://scholar.lib.ntnu.edu.tw/zh/publications/%E5%94%90%E5%88%9D%E9%81%93%E5%A3%AB%E6%88%90%E7%8E%84%E8%8B%B1%E9%87%8D%E7%8E%84%E7%9A%84%E6%80%9D%E7%B6%AD%E6%A8%A1%E5%BC%8F%E4%BB%A5%E8%80%81%E5%AD%90%E7%BE%A9%E7%96%8F%E7%82%BA%E8%A8%8E%E8%AB%96%E6%A0%B8%E5%BF%83/?utm_source=chatgpt.com">國立臺灣師範大學研究成果：成玄英重玄思想研究</a></li>
+</ul>
+<hr>
+<p><br></p>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="馬.html">Previous: 馬</a></div>
+<div class="next"><a href="卦象.html">Next: 卦象</a> &gt;&gt;</div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+</body>
+</html>
