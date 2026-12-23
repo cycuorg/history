@@ -191,7 +191,7 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 </header>
 
 <div id="tipue_search_content">
-<h1>鷗社</h1>
+<h1 id="h000010">鷗社 <button type="button" class="copy-short-url" style="font-size:.55em;vertical-align:middle;margin-left:8px;padding:4px 8px;cursor:pointer" onclick="copyShortUrl('h000010', this)">複製短網址</button></h1>
 <nav class="page-navigation" aria-label="Page navigation">
 <div class="previous">&lt;&lt; <a href="佛教.html">Previous: 佛教</a></div>
 <div class="next"><a href="慶饗老典錄.html">Next: 慶饗老典錄</a> &gt;&gt;</div>
@@ -220,7 +220,7 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 <p><img src="./../images/嘉義市公會所2.jpg" alt="" width="300" height="194"></p>
 <p><img src="./../images/嘉義市公會所3.jpg" alt="" width="300" height="183"></p>
 <p>1934年 (昭和九年)，五州詩人聯吟大會，由台南州主辦，嘉義市輪值於嘉義市公會堂。當時集全臺島社與詩人 231 人，由嘉社專務蘇孝德主持，並由營林所準備特別列車載詩人上阿里山覽勝，以營林所俱樂部提供免費食宿，次日發臨時列車下山。以下照片即為 1934 年（昭和 9 年）當時於嘉義大會時的紀念照片。</p>
-<h1><img src="./../images/全島詩人大會.jpg" alt="" width="300" height="169"><br></h1>
+<h1 id="h000011"><img src="./../images/全島詩人大會.jpg" alt="" width="300" height="169"><br></h1>
 <nav class="page-navigation" aria-label="Page navigation">
 <div class="previous">&lt;&lt; <a href="佛教.html">Previous: 佛教</a></div>
 <div class="next"><a href="慶饗老典錄.html">Next: 慶饗老典錄</a> &gt;&gt;</div>
@@ -274,5 +274,18 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 <script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
 <script src="./../static/chimper/js/aos.js"></script>
 <script src="./../static/chimper/js/main.js"></script>
+<script>
+async function copyShortUrl(id, button) {
+  const url = new URL('s/' + encodeURIComponent(id) + '/', document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const old = button.textContent;
+    button.textContent = '已複製';
+    setTimeout(() => button.textContent = old || '複製短網址', 1800);
+  } catch (e) {
+    window.prompt('請複製短網址：', url);
+  }
+}
+</script>
 </body>
 </html>

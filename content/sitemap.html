@@ -193,36 +193,36 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 <div id="tipue_search_content">
 <h1>網站地圖</h1>
 <ul>
-<li><a href="About.html">About</a>
+<li><a href="About.html">About</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000001', this)">複製短網址</button>
 <ul>
-<li><a href="啟動.html">啟動</a></li>
-<li><a href="道德經.html">道德經</a>
+<li><a href="啟動.html">啟動</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000002', this)">複製短網址</button></li>
+<li><a href="道德經.html">道德經</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000003', this)">複製短網址</button>
 <ul>
-<li><a href="創新者建言.html">創新者建言</a></li>
+<li><a href="創新者建言.html">創新者建言</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000004', this)">複製短網址</button></li>
 </ul>
 </li>
-<li><a href="馬.html">馬</a></li>
+<li><a href="馬.html">馬</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000005', this)">複製短網址</button></li>
 </ul>
 </li>
-<li><a href="老子義疏.html">老子義疏</a></li>
-<li><a href="卦象.html">卦象</a>
+<li><a href="老子義疏.html">老子義疏</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000006', this)">複製短網址</button></li>
+<li><a href="卦象.html">卦象</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000007', this)">複製短網址</button>
 <ul>
-<li><a href="山澤損.html">山澤損</a></li>
+<li><a href="山澤損.html">山澤損</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000008', this)">複製短網址</button></li>
 </ul>
 </li>
-<li><a href="佛教.html">佛教</a></li>
-<li><a href="鷗社.html">鷗社</a>
+<li><a href="佛教.html">佛教</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000009', this)">複製短網址</button></li>
+<li><a href="鷗社.html">鷗社</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000010', this)">複製短網址</button>
 <ul>
-<li><a href="慶饗老典錄.html">慶饗老典錄</a></li>
+<li><a href="慶饗老典錄.html">慶饗老典錄</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000012', this)">複製短網址</button></li>
 </ul>
 </li>
-<li><a href="蔣介石.html">蔣介石</a></li>
-<li><a href="228.html">228</a>
+<li><a href="蔣介石.html">蔣介石</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000013', this)">複製短網址</button></li>
+<li><a href="228.html">228</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000014', this)">複製短網址</button>
 <ul>
-<li><a href="前因後果.html">前因後果</a></li>
+<li><a href="前因後果.html">前因後果</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000015', this)">複製短網址</button></li>
 </ul>
 </li>
-<li><a href="延平學院.html">延平學院</a></li>
+<li><a href="延平學院.html">延平學院</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000016', this)">複製短網址</button></li>
 </ul>
 
 </div><!-- /tipue_search_content -->
@@ -251,5 +251,18 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 <script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
 <script src="./../static/chimper/js/aos.js"></script>
 <script src="./../static/chimper/js/main.js"></script>
+<script>
+async function copyShortUrl(id, button) {
+  const url = new URL('s/' + encodeURIComponent(id) + '/', document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const old = button.textContent;
+    button.textContent = '已複製';
+    setTimeout(() => button.textContent = old || '複製短網址', 1800);
+  } catch (e) {
+    window.prompt('請複製短網址：', url);
+  }
+}
+</script>
 </body>
 </html>
