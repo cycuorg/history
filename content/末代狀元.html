@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>末代狀元</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>History</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="About.html">About</a><ul class="dropdown">
+<li><a href="%E5%95%9F%E5%8B%95.html">啟動</a></li>
+<li class="has-children"><a href="%E9%81%93%E5%BE%B7%E7%B6%93.html">道德經</a><ul class="dropdown">
+<li><a href="%E5%89%B5%E6%96%B0%E8%80%85%E5%BB%BA%E8%A8%80.html">創新者建言</a></li>
+</ul>
+</li>
+<li><a href="%E9%A6%AC.html">馬</a></li>
+</ul>
+</li>
+<li><a href="%E8%80%81%E5%AD%90%E7%BE%A9%E7%96%8F.html">老子義疏</a></li>
+<li class="has-children"><a href="%E5%8D%A6%E8%B1%A1.html">卦象</a><ul class="dropdown">
+<li><a href="%E5%B1%B1%E6%BE%A4%E6%90%8D.html">山澤損</a></li>
+</ul>
+</li>
+<li><a href="%E4%BD%9B%E6%95%99.html">佛教</a></li>
+<li class="has-children"><a href="%E6%B8%85%E6%9C%9D.html">清朝</a><ul class="dropdown">
+<li><a href="%E6%9C%AB%E4%BB%A3%E7%8B%80%E5%85%83.html">末代狀元</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="%E9%B7%97%E7%A4%BE.html">鷗社</a><ul class="dropdown">
+<li><a href="%E6%85%B6%E9%A5%97%E8%80%81%E5%85%B8%E9%8C%84.html">慶饗老典錄</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="%E5%8F%B0%E7%81%A3.html">台灣</a><ul class="dropdown">
+<li><a href="%E8%94%A3%E4%BB%8B%E7%9F%B3.html">蔣介石</a></li>
+<li class="has-children"><a href="228.html">228</a><ul class="dropdown">
+<li><a href="%E5%89%8D%E5%9B%A0%E5%BE%8C%E6%9E%9C.html">前因後果</a></li>
+</ul>
+</li>
+<li><a href="%E5%BB%B6%E5%B9%B3%E5%AD%B8%E9%99%A2.html">延平學院</a></li>
+</ul>
+</li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<h1 id="h000017">末代狀元 <button type="button" class="copy-short-url" style="font-size:.55em;vertical-align:middle;margin-left:8px;padding:4px 8px;cursor:pointer" onclick="copyShortUrl('h000017', this)">複製短網址</button></h1>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="%E6%B8%85%E6%9C%9D.html">Previous: 清朝</a></div>
+<div class="next"><a href="%E9%B7%97%E7%A4%BE.html">Next: 鷗社</a> &gt;&gt;</div>
+</nav>
+
+<p><img src="./../images/%E6%B8%85%E4%BB%A3%E6%AE%BF%E8%A9%A6%E7%AD%96%E5%8D%B7.png" alt="" width="300" height="204"></p>
+<p><img src="./../images/%E6%9C%AB%E4%BB%A3%E7%8B%80%E5%85%83%E6%9B%B8%E6%B3%95.png" alt="" width="300" height="759"><br></p>
+<p>這是一份清代<strong>殿試策卷</strong>的部分內容。作者劉春霖是光緒三十年（1904年）甲辰科狀元，也是中國科舉史上最後一位狀元。</p>
+<p><strong>考生資料</strong></p>
+<p>劉春霖，30歲，直隸河間府肅寧縣人。他以拔貢生身分，在光緒二十八年考中順天鄉試成為舉人，三十年會試又考中，因而參加殿試。卷上並列出曾祖、祖父、父親三代姓名，三人都沒有做過官，註記為已故。</p>
+<p><strong>開場：盛世要能聽直言</strong></p>
+<p>賢明的君主不怕改過，所以盛世會鼓勵臣子直言勸諫。他舉漢文帝、漢武帝和宋仁宗為例，說明朝廷廣開言路、選拔人才，才有賈誼、蘇軾等人勇於指出朝政缺失。</p>
+<p><strong>重點：理財要靠開源</strong></p>
+<p>前人談富國，多主張找出浪費的根源並加以節制。劉春霖認為這固然有道理，但當時<strong>開源比節流更重要</strong>，因為通商以來財富不斷外流，再怎麼省也救不了貧窮。他主張振興實業：</p>
+<ul>
+<li><strong>農業：</strong> 中國土地肥沃廣闊，位處溫帶，適合各種作物，應該好好講求農政。</li>
+<li><strong>工業：</strong> 四億人民勤勞聰明，沿海的福建、廣東人已能仿造洋貨，政府若加以提倡，不難推陳出新。</li>
+<li><strong>商業：</strong> 西方以商業勝敗衡量國力，中國商業不振，利益外流日益嚴重，應擴大商務來抵制。</li>
+</ul>
+<p>這樣一來，就能做到沒有荒地、沒有無業遊民，經濟利權也能挽回。</p>
+<p><strong>結尾</strong></p>
+<p>皇上固然要保持節儉的美德，但更必須廣闢財源。這是必須順應時勢調整的第三件事。</p>
+<p><strong>一句話總結：</strong> 面對清末財政困窘與外國經濟壓力，光靠省錢不夠，必須發展農、工、商來富國。</p>
+<p>文末提到「三也」，可見前面應該還有另外兩點，但圖中看不到，這張照片可能只是全卷的節錄或拼接。</p>
+<hr>
+<p><strong>完整試卷: </strong><a href="https://www.shuge.org/meet/topic/39498/">書格網站</a></p>
+<h4>一、履歷</h4>
+<blockquote>
+<p>應殿試舉人臣劉春霖，年三十歲，直隸河間府肅甯縣人，由拔貢生應光緒二十八年順天鄉試中式，由舉人應光緒三十年會試中式，恭應殿試，謹將三代腳色開具於後：曾祖永生未仕，故；祖昆儀未仕，故；父魁書未仕，故。</p>
+</blockquote>
+<p><strong>白話：</strong> 參加殿試的舉人、臣子劉春霖，三十歲，直隸河間府肅寧縣人。以拔貢生身分於光緒二十八年考中順天鄉試，又以舉人身分於光緒三十年考中會試，現在恭敬地參加殿試。謹將祖上三代履歷列下：曾祖父永生、祖父昆儀、父親魁書，都未曾做官，均已去世。</p>
+<h4>二、開場</h4>
+<blockquote>
+<p>臣對：臣聞王者不吝改過，故盛世有直言極諫之科，學者義取匡時，故貞士有盡忠竭愚之志。昔漢文帝除誹謗之法，而後賈山、賈誼爭致其忠讜之謨；武帝崇尚儒術、詔舉賢良，而後董仲舒、嚴安、徐樂之徒羣集於闕下；宋仁宗復制舉諸科，除越職言事之禁，而後蘇軾、蘇轍對策，極言時政闕失。其於任官治兵之要，裕財正俗之方，類能指陳利害，上廣人主聰聽，下繫四海安危，非僅在詞章之末也。</p>
+</blockquote>
+<p><strong>白話：</strong> 臣回答：臣聽說君王不吝於改正過錯，所以盛世設有鼓勵直言勸諫的考科；讀書人求學是為了匡正時局，所以正直之士有盡忠獻策的志向。漢文帝廢除誹謗罪，賈山、賈誼便爭相提出忠直的建議；漢武帝尊崇儒術、下詔選拔賢良，董仲舒、嚴安、徐樂等人便聚集朝廷；宋仁宗恢復制舉，解除越職議政的禁令，蘇軾、蘇轍便在對策中暢言施政缺失。他們對用人、治軍、富國、端正風俗，大多能指出利害，對上擴展君主的見聞，對下關係天下安危，並非只是賣弄文章。</p>
+<blockquote>
+<p>夫殷憂所以啟聖，多難所以興邦，勢有必然，理無或爽。欽惟皇帝陛下踐阼以來，勤求治道，惟日孜孜者，三十年矣，然而治效未彰，外患日亟，意者因時制宜之道或有未盡歟。</p>
+</blockquote>
+<p><strong>白話：</strong> 深切的憂患能啟發聖明，多難能使國家振興，這是必然的道理。皇上即位以來勤勉求治三十年，然而成效還不明顯，外患日益緊迫，想來是因應時勢的辦法還有不足吧。</p>
+<blockquote>
+<p>迺者臨軒試士，冀得嘉謨，舉察吏、治軍、理財、勵士諸大政，進臣等於廷而策之。臣愚陋何能與此，顧自幼學以來，亦嘗究心於治忽之原，攷求乎中外之故，懷欲陳之，而未有路。茲承大對，諭旨勉以直言無隱，何敢飾辭頌美，而不竭其款款之愚。</p>
+</blockquote>
+<p><strong>白話：</strong> 如今皇上親自考試士人，希望得到良策，以整頓吏治、治軍、理財、鼓勵士人等大政垂問。臣淺陋，本不足以參與，但自幼也曾用心研究治亂的根源和中外的情勢，心中有話卻無處可說。現在奉旨直言，怎敢只說歌功頌德的話，而不獻上一片愚誠？</p>
+<h4>三、第一策：吏治</h4>
+<blockquote>
+<p>伏讀《制策》有曰：君人之道，子育為心，而因求簡賢輔治之法，此誠安民之急務也。臣惟民間疾苦，惟守令知之最真，故欲平治天下，必自重守令始。昔漢以六條察二千石，而以察令之權寄之於守，此與今制用意相同。然漢代循良之吏後先相望，而今治效不古若者，豈非粉飾欺蔽之習有所未除乎？欲杜粉飾欺蔽之習，在通上下之情。長官勤求民隱，不敢自尊，則屬吏清慎自持，不敢作偽，自然之理也。</p>
+</blockquote>
+<p><strong>白話：</strong> 臣讀到策問說，君主應以愛民如子為心，因而詢問選拔賢才輔政的方法，這確實是安定百姓的急務。民間疾苦，知府、知縣知道得最清楚，所以治理天下必須先重視地方官。漢代用六條標準考察郡守，再把考察縣令的權力交給郡守，用意和現今制度相同。然而漢代好官接連出現，今日治績卻不如古代，豈不是因為粉飾欺瞞的習氣尚未革除？要杜絕它，就要讓上下實情相通。長官勤於探訪民間困苦，不擺架子，屬下自然清廉謹慎，不敢作假。</p>
+<blockquote>
+<p>且夫今之守令，其任較前世為尤重，其事較古時為更繁，何也？世局日變，萬政待興。舉凡學堂、警察、交涉、工藝諸政，皆非不學之人所能董理。將欲任以繁劇，必先擴其見聞，是在長官加意陶成，俾咸具溥通之知識，而後委之以任而不惑，責之以事而不迷，綱舉目張，不勞而理。今各省雖設館課吏，多屬具文，歲月一試，不過較文字之工而已，政績何由而成，循聲何由而著耶？</p>
+</blockquote>
+<p><strong>白話：</strong> 如今地方官責任更重、事務更繁，因為時局日日在變，百事待辦。學校、警察、外交、工藝等政務，都不是不學無術的人能管理的。要委以重任，必須先擴展他們的見聞，由長官用心培養，使他們具備普通的新知識，這樣辦事才不會迷惑，抓住綱要就能輕鬆治理。現在各省雖設機構考核官員，多半流於形式，定期考試只比文章好壞，怎能做出政績、贏得好官聲呢？</p>
+<blockquote>
+<p>漢制，縣邑丞尉多以本郡人為之，利弊其所夙悉，故治效易彰，此周官遺意，其法似可仿行。果能博采公論，慎選賢紳，於治必有裨補，不必過為疑也。皇上澄清吏治，必先通上下之情，此不得不因時制宜者一也。</p>
+</blockquote>
+<p><strong>白話：</strong> 漢代的縣丞、縣尉多由本郡人擔任，他們熟悉地方利弊，治理容易見效，這是《周禮》遺留的精神，似可仿效。若能廣納公論，慎選賢良士紳協助，對治理必有幫助，不必過度疑慮。皇上要整頓吏治，必須先使上下相通，這是必須順應時勢調整的第一件事。</p>
+<h4>四、第二策：軍事</h4>
+<blockquote>
+<p>《制策》又以三代之制寓兵於農，因詳究歷代兵制之得失。臣謹案：井田溝洫之法廢，遂專用徵兵。漢高祖設輕車騎士、材官樓船，常以秋後講肄，課試各隨其地之所宜；唐初置府兵，中葉以後專用徵兵；宋韓琦之議養兵，蘇軾之言定軍制練軍，實皆深切著明。今日環球列邦多以尚武立國，知兵之選徧於士夫，體育之規基諸童稚。夫兵凶戰危，自古為戒，故孔子以軍旅未學辭衛靈公，誠以窮兵不已，終至於亂。左氏亦言：兵猶火也，不戢將自焚。</p>
+</blockquote>
+<p><strong>白話：</strong> 策問又提到夏商周寓兵於農，要求研究歷代兵制得失。井田制廢除後，便專靠徵集軍隊。漢高祖設立車兵、騎兵、步兵和水軍，秋後依各地條件操練考核；唐初設府兵，中期以後改用徵募；宋代韓琦討論養兵、蘇軾主張確立軍制並練兵，都很透徹。今天各國多以尚武立國，讀書人普遍懂軍事，體育從兒童做起。不過戰爭凶險，自古引以為戒，所以孔子以沒學過軍事為由，回絕衛靈公的詢問，因為窮兵黷武終會導致禍亂。《左傳》也說：用兵像火，不加節制就會燒到自己。</p>
+<blockquote>
+<p>然自有國家以來，必不可一日去兵，此非第羽翼爪牙之說也，如人身然，血肉既具，必有氣力以貫注之，而後足以發揮其精神，以生存於萬類競爭之世。人身之氣力不足，則血肉有壅滯潰敗之憂，而精神亦無所附麗，是以由唐虞三代以至於宋明，數千年來無不以兵制為急務，乃世之論者動是古而非今，輒謂人民歲輸數千萬之資財，以養此坐食驕惰之兵，固不如古者寓兵於農之善。不知天下之事皆日趨於變，況以今日，羣雄角逐，戰術之變幻、器械之精利，雖日召其兵而教練之，猶未必勝人，而謂集氓隸於行間，驅之以臨戰陣，庸有幸乎？然則兵者固必教之於平時，而又既精且多，然後可並立於羣雄之間，所謂氣力充而精神煥矣。皇上整軍經武，士卒以知學為先，此不得不因時制宜者二也。</p>
+</blockquote>
+<p><strong>白話：</strong> 然而有國家就一天不能沒有軍隊。軍隊不只是爪牙護衛，它好比人的氣力：有了血肉，還要有氣力貫穿，才能振作精神，在激烈競爭中生存。氣力不足，身體會衰敗，精神也無所依附。所以從堯舜到宋明，歷代都重視兵制。有些論者總是厚古薄今，認為百姓每年繳納數千萬錢財，養一群坐吃驕惰的兵，不如古代寓兵於農。他們不知道天下事不斷在變。如今列強角逐，戰術多變、武器精良，即使天天訓練，也未必能勝過別人，臨時拉百姓上戰場，怎能僥倖取勝？所以軍隊必須平時訓練，又精又多，才能與列強並立。皇上整頓軍備，應讓士兵先求知識，這是必須調整的第二件事。</p>
+<h4>五、第三策：理財</h4>
+<blockquote>
+<p>《制策》又曰：《周禮》太宰以九式均節財用，而因求節流之法。臣謹案：職內掌邦之賦入，職歲掌邦之賦出，此即近世各國所謂豫算、決算也。昔蘇軾之策理財，謂天下之費，有去之甚易而無損，存之甚難而無益；曾鞏之議經費，謂浮者必求其所以浮之自而杜之，約者必本其所以約之由而從之，皆扼要之論。</p>
+</blockquote>
+<p><strong>白話：</strong> 策問又提到《周禮》中太宰以九種法則控制支出，因而詢問節流之道。《周禮》的「職內」掌管收入，「職歲」掌管支出，就相當於近代各國的預算和決算。蘇軾認為有些開支裁掉很容易且毫無損害，保留卻很吃力又沒有益處；曾鞏認為要找出浪費的根源加以杜絕，找出節約的原因加以遵循，都是切中要點的見解。</p>
+<blockquote>
+<p>然臣謂理財於今日，節流不如開源之尤要。蓋自通商以來，利源外溢，雖百計節省而無救於貧。開源之道，在振興實業。中國神皋沃壤，幅員縱橫寥廓，且地處溫帶之下，百物皆宜，則當講求農事。人民四百兆，善耐勞苦，而且心思聰敏，中外交通以後，閩粵瀕海之人類能仿造洋貨，果其加意提倡，不難日出新製，則宜振興工藝。歐西以商業之勝衰為國力之強弱，輪帆交錯，以爭海外利權。中國商業不興，漏卮日鉅，欲圖抵制之道，則宜擴充商務，如此則野無曠土，市無游民，精華日呈，然後利權可挽。皇上慎乃儉德，而尤必廣闢利源，此不得不因時制宜者三也。</p>
+</blockquote>
+<p><strong>白話：</strong> 但臣認為今日理財，開源比節流更重要。通商以來財富外流，再怎麼節省也救不了貧窮。開源在於振興實業。中國土地肥沃廣闊，位處溫帶，百物皆宜，應講求農業。人民有四億，刻苦耐勞又聰明，中外往來後，福建、廣東沿海居民多能仿造洋貨，若用心提倡，不難天天推出新產品，應振興工業。歐洲以商業盛衰決定國力強弱，船隻往來爭奪海外利益。中國商業不振，財富流失日增，要抵制就應擴展商務。如此沒有荒地、沒有遊民，物產精華日益展現，經濟利權就能挽回。皇上保持節儉美德，更要廣開財源，這是必須調整的第三件事。</p>
+<h4>六、第四策：教育與士風</h4>
+<blockquote>
+<p>《制策》又以士習之邪正，視乎教育之得失，因欲範圍多士，使四海之內，邪慝不興，此今日學界之要圖也。臣惟古者司徒修明理教，以選士、俊士、造士為任官之法。漢重明經，復設孝廉、賢良諸科，其時賈、董之徒，最稱淵茂；東漢之士，以節義相高，而不免清議標榜之病；唐初文字最盛，中葉而後，干進者至有求知己與溫卷之名，而士習大壞；宋世名儒輩出，各有師承，至於崇廉恥、敦氣節，流風所被，迄有明而未衰。雖其人能自樹立，亦以教學相勉，師道立而善人多也。</p>
+</blockquote>
+<p><strong>白話：</strong> 策問又認為士風正邪取決於教育得失，希望引導讀書人，使天下不生邪惡，這是今日教育界的要務。古代由司徒推行倫理教化，分級選拔人才任官。漢代重視經學，又設孝廉、賢良等科，賈誼、董仲舒等人學問最深厚；東漢士人以節操道義相尚，但不免有互相品評吹捧的弊病；唐初文學最盛，中期以後，求官者甚至到處找賞識自己的人、反覆投送詩文，士風大壞；宋代名儒輩出，各有師承，崇尚廉恥、重視氣節，風氣延續到明代不衰。這固然因為他們能自立，也因為以教學互相勉勵，師道建立了，好人自然多。</p>
+<blockquote>
+<p>夫大道載於六經，而倫理先乎百行。今日浮蕩之士，未窺西學，已先有毀裂名教之心。故欲正人心、端士習，必以明倫為先，欲明倫理，必以尊經為首，此即國粹保存之義。皇上倡明文教，必以經學正其趨，此不得不因時制宜者四也。</p>
+</blockquote>
+<p><strong>白話：</strong> 大道記載在六經中，倫理是一切品行之首。如今一些浮躁的讀書人，連西學都還沒摸到門路，就先想破壞傳統禮教。所以要端正人心和士風，必須先闡明倫理；要闡明倫理，必須先尊崇經書，這就是保存國粹的意義。皇上提倡文教，應以經學引導方向，這是必須調整的第四件事。</p>
+<h4>七、結論</h4>
+<blockquote>
+<p>凡此四者，皆保世之閎規，救時之要務。荀子曰：「法後王。」董仲舒曰：「為政不調甚者，更張乃可為理。」夫使時移勢異，而猶拘守成法，此《呂氏春秋》所譏病變而藥不變者也。自古有治人，無治法，故孔子曰：「為政在人，取人以身。」臣尤伏願皇上懋學修身，以為出治之原，然後用人行政，天下可以安坐而理也。故有湯武而後有伊呂之臣；有堯舜而後有勳華之業。由是以課官，而官無不職，以治兵，而兵無不精，以理財，而度支無匱乏之憂，以勵學，而士林作忠貞之氣，則我國家億萬年有道之長基此矣。</p>
+</blockquote>
+<p><strong>白話：</strong> 這四件事都是保全天下的宏大規劃、挽救時局的要務。荀子主張效法後代聖王；董仲舒認為政治嚴重失調時，必須改弦更張才能治好。時勢變了還死守舊法，正如《呂氏春秋》所譏笑的：病情變了，藥方卻不換。自古只有善於治理的人，沒有自行見效的法令，所以孔子說施政在於得人，而能否得人取決於自身修養。臣尤其盼望皇上勤學修身，作為治國根源，再去用人施政，天下便能從容治理。有商湯、周武王，才有伊尹、呂尚這樣的臣子；有堯舜，才有那樣的功業。由此考核官員，官員無不稱職；治理軍隊，軍隊無不精良；管理財政，不愁匱乏；鼓勵學術，士人興起忠貞之氣。國家萬年長治的基礎就在這裡。</p>
+<h4>八、結語</h4>
+<blockquote>
+<p>臣末學新進，罔識忌諱，干冒宸嚴，不勝戰慄隕越之至。臣謹對。</p>
+</blockquote>
+<p><strong>白話：</strong> 臣學識淺薄、初入仕途，不懂忌諱，冒犯皇上威嚴，不勝惶恐戰慄。臣恭敬地回答。</p>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="%E6%B8%85%E6%9C%9D.html">Previous: 清朝</a></div>
+<div class="next"><a href="%E9%B7%97%E7%A4%BE.html">Next: 鷗社</a> &gt;&gt;</div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+<script>
+async function copyShortUrl(id, button) {
+  const url = new URL('s/' + encodeURIComponent(id) + '/', document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const old = button.textContent;
+    button.textContent = '已複製';
+    setTimeout(() => button.textContent = old || '複製短網址', 1800);
+  } catch (e) {
+    window.prompt('請複製短網址：', url);
+  }
+}
+</script>
+</body>
+</html>

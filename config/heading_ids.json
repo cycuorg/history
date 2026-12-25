@@ -45,9 +45,9 @@
     "title": "佛教"
   },
   "h000010": {
-    "file": "鷗社.html",
+    "file": "清朝.html",
     "status": "active",
-    "title": "鷗社"
+    "title": "清朝"
   },
   "h000012": {
     "file": "慶饗老典錄.html",
@@ -73,5 +73,20 @@
     "file": "延平學院.html",
     "status": "active",
     "title": "延平學院"
+  },
+  "h000017": {
+    "file": "末代狀元.html",
+    "status": "active",
+    "title": "末代狀元"
+  },
+  "h000018": {
+    "file": "鷗社.html",
+    "status": "active",
+    "title": "鷗社"
+  },
+  "h000019": {
+    "file": "台灣.html",
+    "status": "active",
+    "title": "台灣"
   }
 }
