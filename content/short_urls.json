@@ -106,5 +106,17 @@
     "status": "active",
     "target": "台灣.html#h000019",
     "title": "台灣"
+  },
+  "h000020": {
+    "file": "科普.html",
+    "status": "active",
+    "target": "科普.html#h000020",
+    "title": "科普"
+  },
+  "h000021": {
+    "file": "石油.html",
+    "status": "active",
+    "target": "石油.html#h000021",
+    "title": "石油"
   }
 }
